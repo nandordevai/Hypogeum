@@ -13,7 +13,7 @@ I primarily focus on **dark/ritual ambient, drone, and industrial** genres. Whil
 
 # Submission Guidelines
 
-* I only feature art made by humans, please **don’t submit AI-generated tracks, images, or text**. I’m no hypocrite, I also use AI sometimes for translating or editing posts, so if you use AI in the process as a tool, that’s acceptable. But if your art was made **by AI**, then it has no place here. If I discover it later, I’ll remove it from the site and all your future submissions will be automatically banned.
+* I only feature art made by humans, please **don’t submit AI-generated tracks, images, or text**. I’m no hypocrite, I also use AI sometimes for translating or editing posts, so if you use AI in the process as a tool, that’s acceptable. But if your art was made **by AI**, then it has no place here. If I discover it later, I’ll remove it from the site and all your future submissions will be automatically banned. Please always include the name of the artist who made the album artwork, otherwise I have to assume that it’s also AI. (I’m sorry about all these requirements but this is how things are now.)
 * Please send **streaming links** (Bandcamp, SoundCloud) or download codes if possible.
 * If you’re sending file downloads, please make sure they’re **properly tagged** with the artist name, album, and track titles. It saves me a lot of time on the “admin” side so I can focus on actually listening to the music.
 * Sending music **doesn’t guarantee** a review or a feature. This is a labor of love, so coverage depends on my own curation and how much time I have available.
