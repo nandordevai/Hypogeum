@@ -1,15 +1,4 @@
 {% extends '_layouts/base.njk' %}
 
 {% block content %}
-<h1 class="current-issue">Issue {{ currentIssue }}&nbsp;–&nbsp;{{ currentIssueDate | formatIssueDate }}</h1>
-<main class="index">
-
-{% for post in collections.currentIssue %}
-  <article class="index__article {% if loop.first %}index__editorial{% endif %}">
-    <h1 class="index__title"><a class="index__link" href="{{ post.url }}">{{ post.data.title }}</a></h1>
-    {{ post.templateContent | excerpt(post.url) | safe }}
-  </article>
-{% endfor %}
-
-</main>
 {% endblock %}

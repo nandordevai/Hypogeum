@@ -5,7 +5,6 @@ import { readFileSync, writeFileSync } from 'fs';
 import { EleventyRenderPlugin } from '@11ty/eleventy';
 
 const bandcamp = JSON.parse(readFileSync('./_data/bandcamp.json'));
-const issues = JSON.parse(readFileSync('./_data/issues.json'));
 const excerptSeparator = '<!-- more -->';
 const isProduction = process.env.ELEVENTY_RUN_MODE === 'build';
 
@@ -25,16 +24,6 @@ export default function (config) {
     config.addPlugin(EleventyRenderPlugin);
     config.addWatchTarget('src/scss');
     config.setDataDeepMerge(true);
-
-    // data
-
-    config.addGlobalData('currentIssue', function () {
-        return issues.length;
-    });
-
-    config.addGlobalData('currentIssueDate', function () {
-        return issues.at(-1);
-    });
 
     // preprocessor
 
@@ -84,33 +73,13 @@ export default function (config) {
             : content
     ));
 
-    config.addFilter('formatIssueDate', function (date) {
-        const options = { month: 'long', year: 'numeric', timeZone: 'UTC' };
-        return new Intl.DateTimeFormat('en-US', options).format(new Date(date));
-    });
-
     // collection
-
-    config.addCollection('currentIssue', (collection) => {
-        const lastNum = issues.length;
-
-        const currentPosts = collection.getFilteredByTag('post').filter(post => {
-            const postIssue = post.data.issue ?? 0;
-            return String(postIssue) === String(lastNum);
-        }).sort((a, b) => a.data.order - b.data.order);
-        return currentPosts;
-    });
 
     config.addCollection('menu', (collection) => {
         return collection.getFilteredByTag('page').sort((a, b) => a.data.order - b.data.order);
     });
 
-    config.addCollection('archive', (collection) => {
-        const posts = collection.getFilteredByTag('post')
-            .filter((post) => post.date < new Date('2026-10-01T00:00:00Z'))
-            .sort((a, b) => b.date.getTime() - a.date.getTime());
-        return posts;
-    });
+    // TODO: archive
 
     // extension
 
