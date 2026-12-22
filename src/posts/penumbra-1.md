@@ -1,7 +1,10 @@
 ---
-title: 'Penumbra #1'
-tags: [post, penumbra]
+title: 'Penumbra – Start of a new column'
+tags: post
 date: 2026-11-12 19:00:00 +01:00
+indexCol: 3
+indexPos: 2
+column: Penumbra
 ---
 
 From time to time I encounter art that I’d really like to review or recommend to the readers of Hypogeum, even though it doesn’t belong to the musical genres I usually write about. It might be a different kind of music, or not even music at all; maybe fine arts or literature. This column will be the place for all these random recommendations and reviews. I hope every reader finds something interesting in these articles.

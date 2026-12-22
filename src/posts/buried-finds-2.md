@@ -1,12 +1,13 @@
 ---
-title: 'Buried Finds #2'
-tags:
-  - post
-  - buried-finds
+title: 'Enchantments from the Moon to the Arctics'
+tags: post
 date: 2026-11-12 19:00:00 +01:00
+indexCol: 1
+indexPos: 3
+column: 'Buried Finds'
 ---
 
-Let’s continue the excavation from where we left off [in the first post](/archive/buried-finds-1).
+Let’s continue the excavation from where we left off in the first post.
 
 <!-- more -->
 

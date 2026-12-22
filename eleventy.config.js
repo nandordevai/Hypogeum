@@ -5,7 +5,6 @@ import { readFileSync, writeFileSync } from 'fs';
 import { EleventyRenderPlugin } from '@11ty/eleventy';
 
 const bandcamp = JSON.parse(readFileSync('./_data/bandcamp.json'));
-const excerptSeparator = '<!-- more -->';
 const isProduction = process.env.ELEVENTY_RUN_MODE === 'build';
 
 export default function (config) {
@@ -25,6 +24,7 @@ export default function (config) {
     config.addPlugin(EleventyRenderPlugin);
     config.addWatchTarget('src/scss');
     config.setDataDeepMerge(true);
+    config.setFrontMatterParsingOptions({ excerpt: true, excerpt_separator: '<!-- more -->' });
 
     // preprocessor
 
@@ -66,18 +66,27 @@ export default function (config) {
         return `<iframe class="youtube" src="${src}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
     });
 
-    // filter
-
-    config.addFilter('excerpt', (content, _url) => (
-        content.includes(excerptSeparator)
-            ? content.split(excerptSeparator)[0]
-            : content
-    ));
-
     // collection
 
     config.addCollection('menu', (collection) => {
         return collection.getFilteredByTag('page').sort((a, b) => a.data.order - b.data.order);
+    });
+
+    config.addCollection('indexFeatured', (collection) => {
+        const columns = [];
+        for (let i = 0; i < 3; i++) {
+            columns[i] = collection.getAll()
+                .filter(item => item.data.indexCol === i + 1)
+                .sort((a, b) => a.data.indexPos - b.data.indexPos);
+        }
+        return columns;
+    });
+
+    config.addCollection('mixtapes', (collection) => {
+        return collection.getAll()
+            .filter(item => item.data.column === 'Mixtape')
+            .sort((a, b) => a.data.date - b.data.date)
+            .slice(0, 1);
     });
 
     // TODO: archive

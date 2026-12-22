@@ -102,7 +102,7 @@ a:active {
   transform: translate(-50%, -50%);
   width: 8rem;
   height: 8rem;
-  background-image: url("logo.png");
+  background-image: url("/img/logo.png");
   background-size: contain;
   background-position: center;
   background-repeat: no-repeat;

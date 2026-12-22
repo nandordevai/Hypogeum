@@ -1,4 +1,60 @@
 {% extends '_layouts/base.njk' %}
 
 {% block content %}
+
+<main class="masonry-container">
+
+{% for column in collections.indexFeatured %}
+<section class="column">
+
+  {% for post in column %}
+  <a href="#" class="card">
+    <div class="card__header">{{ post.data.column }}</div>
+    <h2 class="card__title {{ 'card__title--lg' if post.data.featured }}">{{ post.data.title }}</h2>
+    <p class="card__excerpt">
+      {{ post.data.page.excerpt }}
+    </p>
+    <div class="card__footer">
+      {{ post.data.date.toLocaleString('en-GB', {
+        year: 'numeric', month: 'long', day: 'numeric', hour: 'numeric', minute: 'numeric'
+      }) }}
+    </div>
+  </a>
+  {% endfor %}
+
+</section>
+{% endfor %}
+
+<section>
+  <div class="card mixtape">
+    <div class="card__header">Mixtapes</div>
+    <h2 class="card__title">MIXTAPE #5: <br>Exodus of the gods</h2>
+
+    <iframe width="100%" height="130" src="https://player-widget.mixcloud.com/widget/iframe/?26=1&hide_cover=1&hide_artwork=1&feed=%2Fhypogeum_hu%2Fhypogeum-5%2F&utm_medium=share&utm_source=embed&utm_content=show&utm_term=VXNlcjo1MjM4NzIwMA%3D%3D" frameborder="0" allow="encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;" ></iframe>
+
+    <ol class="mixtape__tracklist">
+      <li class="mixtape__track">Ubekvem - Like Moths To A Flame</li>
+      <li class="mixtape__track">Poena Sensus - Revived From Decay</li>
+      <li class="mixtape__track">Ugasanie - I Will Become Overgrown With Moss</li>
+      <li class="mixtape__track">The Black Monolith - The Venom Of God</li>
+      <li class="mixtape__track">New Risen Throne - God Never Spoke (feat. Phragments)</li>
+      <li class="mixtape__track">Ethnea Nekrōn - Exo-Metempsychosis</li>
+      <li class="mixtape__track">Lambwool - Exodus</li>
+      <li class="mixtape__track">Shibalba - TEΛETH VI</li>
+      <li class="mixtape__track">Sole Massif - Structural Interference</li>
+      <li class="mixtape__track">Hibernant - Burial Of The Planet</li>
+    </ol>
+
+    <p class="card__excerpt">
+      <a href="https://www.mixcloud.com/hypogeum_hu/hypogeum-5/" target="_blank">Listen on Mixcloud</a>
+    </p>
+
+    <div class="card__footer">
+      January 2, 2027
+    </div>
+  </div>
+</section>
+
+</main>
+
 {% endblock %}
