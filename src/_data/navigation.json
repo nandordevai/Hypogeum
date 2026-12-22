@@ -1,0 +1,7 @@
+[
+  { "text": "Index", "url": "/" },
+  { "text": "Archive", "url": "/archive" },
+  { "text": "About", "url": "/about" },
+  { "text": "Contact", "url": "/contact" },
+  { "text": "Submissions", "url": "/submissions" }
+]

@@ -2,7 +2,6 @@
 title: Contact
 tags: page
 layout: page
-order: 3
 ---
 
 <p>Here’s all the ways you can reach me (and my posts in social media). Please use email if you want to send me a message as I don’t check other accounts as often.</p>

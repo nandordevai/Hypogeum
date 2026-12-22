@@ -13,5 +13,6 @@
   &__active-mode {
     border-bottom: var(--border-width) solid var(--text-primary);
     transform: translateY(1px);
+    text-transform: uppercase;
   }
 }

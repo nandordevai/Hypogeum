@@ -12,6 +12,18 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/main.css">
   <script type="module" src="/js/main.js"></script>
+  <script>
+    (function () {
+      try {
+        const saved = localStorage.getItem("theme");
+        // Optional: fall back to system preference if nothing is saved
+        const prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
+        const theme = saved || (prefersLight ? "light" : "dark");
+
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
 
@@ -42,11 +54,10 @@
 
     <nav class="header__nav">
       <ul class="header__nav-links">
-        <li><a href="#" class="active">INDEX</a></li>
-        <li><a href="#">ARCHIVE</a></li>
-        <li><a href="#">ABOUT</a></li>
-        <li><a href="#">CONTACT</a></li>
-        <li><a href="/submissions.html">SUBMISSIONS</a></li>
+        {% for item in navigation %}
+          {% set isActive = page.url | isActiveUrl(item.url) %}
+          <li><a href="{{ item.url }}" {{ 'class=active' if isActive }}>{{ item.text }}</a></li>
+        {% endfor %}
       </ul>
       <!-- <div class="nav-controls">
         <button class="icon-btn" aria-label="Search">
@@ -73,10 +84,10 @@
       © 2027 HYPOGEUM WEBZINE //
     </div>
     <div>
-      <a class="footer__link" href="#">ARCHIVE</a>
-      <a class="footer__link" href="#">ABOUT</a>
-      <a class="footer__link" href="#">CONTACT</a>
-      <a class="footer__link" href="#">SUBMISSIONS</a>
+      <a class="footer__link" href="/archive">ARCHIVE</a>
+      <a class="footer__link" href="/about">ABOUT</a>
+      <a class="footer__link" href="/contact">CONTACT</a>
+      <a class="footer__link" href="/submissions">SUBMISSIONS</a>
     </div>
   </footer>
 

@@ -2,6 +2,7 @@
   --base-size: 1rem;
 
   // fonts
+  // font sizes
   --step: 1.4;
 
   --font-m: var(--base-size);
@@ -13,6 +14,12 @@
   --font-xl: calc(var(--font-l) * var(--step));
   --font-2xl: calc(var(--font-xl) * var(--step));
 
+  // font families
+  --font-serif: 'Cinzel', 'Times New Roman', serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  // --font-body: 'Spectral', 'Times New Roman', serif;
+  --font-body: 'Space Grotesk', 'Helvetica', 'Arial', serif;
+
   // spaces
   --space-xs: calc(var(--base-size) * 0.3);
   --space-s: calc(var(--base-size) * 0.75);
@@ -21,7 +28,9 @@
   --space-xl: calc(2 * var(--space-l));
 
   --border-width: 1px;
+}
 
+:root[data-theme="dark"] {
   // Obsidian Mode (Dark)
   --bg-primary: oklch(0.159 0.002 286);
   --bg-card: oklch(0.188 0.004 286);
@@ -33,17 +42,13 @@
   --text-muted: oklch(0.464 0.010 72);
   --accent-color: oklch(0.742 0.068 75);
   --accent-red: oklch(0.422 0.140 28);
-  --font-serif: 'Cinzel', 'Times New Roman', serif;
-  --font-mono: 'IBM Plex Mono', monospace;
-  // --font-body: 'Spectral', 'Times New Roman', serif;
-  --font-body: 'Space Grotesk', 'Helvetica', 'Arial', serif;
   --grain: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.07'/%3E%3C/svg%3E");
   --logo-opacity: 0.19;
   --logo-blend: screen;
   --logo-brightness: 1.1;
 }
 
-:root.light-mode {
+:root[data-theme="light"] {
   // Limestone Mode (Light)
   --bg-primary: oklch(0.961 0.006 84);
   --bg-card: oklch(0.932 0.008 82);

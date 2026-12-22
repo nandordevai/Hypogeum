@@ -16,14 +16,17 @@ const themeModeText = document.getElementById('themeMode');
 const root = document.documentElement;
 
 themeBtn.addEventListener('click', () => {
-  const isLight = root.classList.toggle('light-mode');
-  let currentTheme = isLight ? 'LIGHT' : 'DARK';
-  themeModeText.textContent = currentTheme;
-  localStorage.setItem('theme', currentTheme);
+  const currentTheme = root.getAttribute('data-theme') || 'dark';
+  const nextTheme = currentTheme === 'light' ? 'dark' : 'light';
+  root.setAttribute('data-theme', nextTheme);
+  themeModeText.textContent = nextTheme;
+  try {
+    localStorage.setItem('theme', nextTheme);
+  } catch (e) {}
 });
 
-root.classList.toggle('light-mode', localStorage.getItem('theme') === 'LIGHT');
 
 document.addEventListener('DOMContentLoaded', () => {
-  themeModeText.textContent = localStorage.getItem('theme') ?? 'DARK';
+  console.log(localStorage.getItem('theme'))
+  themeModeText.textContent = localStorage.getItem('theme') ?? 'dark';
 });

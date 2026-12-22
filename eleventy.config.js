@@ -26,6 +26,14 @@ export default function (config) {
     config.setDataDeepMerge(true);
     config.setFrontMatterParsingOptions({ excerpt: true, excerpt_separator: '<!-- more -->' });
 
+    // filter
+    config.addFilter('isActiveUrl', (currentUrl, targetUrl) => {
+        if (targetUrl === '/') {
+            return currentUrl === '/';
+        }
+        return currentUrl.startsWith(targetUrl);
+    });
+
     // preprocessor
 
     config.addPreprocessor('drafts', 'md', (data, _content) => {
@@ -58,7 +66,6 @@ export default function (config) {
             }
         }
         return `<iframe class="bandcamp" style="border: 0; width: 100%; height: 120px;" src="${bandcamp[url].videoURL}" seamless><a href="${url}">${bandcamp[url].title}</a></iframe>`;
-
     });
 
     config.addShortcode('youtube', (url) => {
@@ -67,18 +74,12 @@ export default function (config) {
     });
 
     config.addPairedShortcode('tracklist', (items) => {
-        return `
-        <ol class="mixtape__tracklist">
+        return `<ol class="mixtape__tracklist">
             ${items.trim().split('\n').map(line => `<li class="mixtape__track">${line}</li>`).join('')}
-        </ol>
-        `;
+        </ol>`;
     });
 
     // collection
-
-    config.addCollection('menu', (collection) => {
-        return collection.getFilteredByTag('page').sort((a, b) => a.data.order - b.data.order);
-    });
 
     config.addCollection('indexFeatured', (collection) => {
         const columns = [];
@@ -91,10 +92,6 @@ export default function (config) {
     });
 
     config.addCollection('mixtapes', (collection) => {
-        console.log(collection.getAll()
-            .filter(item => item.data.column === 'Mixtape')
-            .sort((a, b) => a.data.date - b.data.date)
-            .slice(0, 1));
         return collection.getAll()
             .filter(item => item.data.column === 'Mixtape')
             .sort((a, b) => a.data.date - b.data.date)

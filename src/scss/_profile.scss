@@ -1,0 +1,15 @@
+.profile {
+  display: flex;
+  flex-direction: row;
+  gap: var(--space-m);
+  border-block-start: var(--border-width) solid var(--border-color);
+  padding-block-start: var(--space-m);
+
+  &__image {
+    //
+  }
+
+  &__text {
+    //
+  }
+}
