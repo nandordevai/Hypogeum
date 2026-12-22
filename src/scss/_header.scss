@@ -11,12 +11,11 @@
   &::before {
     content: "";
     position: absolute;
-    top: 50%;
+    top: 52%;
     left: 50%;
     transform: translate(-50%, -50%);
-    // FIXME: resize with title properly
-    width: 8rem;
-    height: 8rem;
+    width: 50%;
+    height: 50%;
     background-image: url('/img/logo.png');
     background-size: contain;
     background-position: center;
@@ -50,6 +49,10 @@
     padding-block: var(--space-m);
     border-bottom: var(--border-width) solid var(--border-color);
     text-align: center;
+  }
+
+  &__deco {
+    font-family: var(--font-deco);
   }
 
   &__sub-masthead {
