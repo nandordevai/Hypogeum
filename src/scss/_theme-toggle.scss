@@ -1,0 +1,17 @@
+.theme-toggle {
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: var(--font-xs);
+  letter-spacing: 0.1em;
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+
+  &__active-mode {
+    border-bottom: var(--border-width) solid var(--text-primary);
+    transform: translateY(1px);
+  }
+}

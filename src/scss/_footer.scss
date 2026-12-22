@@ -1,0 +1,23 @@
+.footer {
+  padding-block: var(--space-l);
+  padding-inline: var(--space-m);
+  border-top: var(--border-width) solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: var(--font-s);
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+
+  &__link {
+    color: var(--text-secondary);
+    text-decoration: none;
+    margin-left: var(--space-m);
+
+    &:hover {
+      color: var(--accent-color);
+    }
+  }
+}

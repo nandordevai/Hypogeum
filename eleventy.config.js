@@ -19,6 +19,7 @@ export default function (config) {
     config.addPassthroughCopy('src/img');
     config.addPassthroughCopy('src/js');
     config.addPassthroughCopy('src/fonts');
+    config.addPassthroughCopy('src/assets');
     config.addPassthroughCopy({ 'src/scss/main.css': 'main.css' });
     config.addPassthroughCopy({ 'src/CNAME': 'CNAME' });
     config.addPlugin(EleventyRenderPlugin);

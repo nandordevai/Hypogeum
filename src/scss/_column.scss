@@ -1,0 +1,10 @@
+.column {
+  border-inline-end: var(--border-width) solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+
+  &:last-child {
+    border-inline-end: none;
+    border-block-end: none;
+  }
+}

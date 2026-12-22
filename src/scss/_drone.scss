@@ -1,0 +1,25 @@
+.drone-toggle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  cursor: pointer;
+  background: none;
+  border: var(--border-width) solid var(--border-color);
+  padding-block: var(--space-xs);
+  padding-inline: var(--space-s);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: var(--font-xs);
+  letter-spacing: 0.1em;
+  transition: all 0.2s ease;
+
+  &:hover {
+    border-color: var(--accent-color);
+    background-color: var(--bg-card);
+  }
+
+  &--active {
+    background-color: var(--accent-red);
+    border-color: var(--accent-red);
+  }
+}

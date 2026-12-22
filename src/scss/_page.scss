@@ -1,0 +1,41 @@
+.page {
+  margin: 0 auto;
+  max-width: 45rem;
+  padding-block-end: var(--space-xl);
+  padding-block-start: var(--space-l);
+  color: var(--text-secondary);
+
+  p {
+    margin-block-end: var(--space-s);
+  }
+
+  &__title,
+  &__subtitle {
+    font-family: var(--font-serif);
+    line-height: 1.25;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-primary);
+  }
+
+  &__title {
+    font-size: var(--font-2xl);
+    margin-block-start: var(--space-l);
+    margin-block-end: var(--space-m);
+  }
+
+  &__subtitle {
+    font-size: var(--font-l);
+    margin-block-start: var(--space-m);
+    margin-block-end: var(--space-s);
+  }
+
+  &__last-update {
+    font-family: var(--font-mono);
+    font-size: var(--font-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent-color);
+  }
+}

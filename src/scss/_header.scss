@@ -1,0 +1,107 @@
+.header {
+  padding-block-start: var(--space-m);
+  padding-inline: var(--space-m);
+  border-bottom: var(--border-width) solid var(--border-color);
+  position: relative;
+
+  * {
+    z-index: 1;
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    // FIXME: resize with title properly
+    width: 8rem;
+    height: 8rem;
+    background-image: url('/img/logo.png');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    pointer-events: none;
+    z-index: -1;
+    opacity: var(--logo-opacity);
+    mix-blend-mode: var(--logo-blend);
+    filter: brightness(var(--logo-brightness));
+  }
+
+  &__top {
+    letter-spacing: 0.14em;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block-end: var(--space-m);
+    border-bottom: var(--border-width) solid var(--border-color);
+    font-family: var(--font-mono);
+    font-size: var(--font-s);
+    text-transform: uppercase;
+
+    * {
+      display: flex;
+      gap: var(--space-l);
+    }
+  }
+
+  &__masthead {
+    padding-block: var(--space-m);
+    border-bottom: var(--border-width) solid var(--border-color);
+    text-align: center;
+  }
+
+  &__sub-masthead {
+    letter-spacing: 0.14em;
+
+    font-family: var(--font-mono);
+    font-size: var(--font-m);
+    font-weight: normal;
+  }
+
+  &__title {
+    letter-spacing: 0.28em;
+    margin-right: -0.28em;
+
+    font-family: var(--font-serif);
+    font-size: clamp(2.5rem, 5.5vw, 6rem);
+    font-weight: 800;
+    line-height: 0.95;
+    text-transform: uppercase;
+    color: var(--text-primary);
+  }
+
+  &__nav {
+    letter-spacing: 0.14em;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: var(--space-s);
+    font-family: var(--font-mono);
+    font-size: var(--font-m);
+  }
+
+  &__nav-links {
+    display: flex;
+    list-style: none;
+    gap: var(--space-s);
+
+    a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      transition: all 0.2s ease;
+      position: relative;
+      padding-block: var(--space-xs);
+      padding-inline: var(--space-m);
+      border-radius: var(--space-xs);
+
+      &:hover,
+      &.active {
+        color: var(--text-primary);
+        background-color: var(--bg-hover);
+      }
+    }
+  }
+}

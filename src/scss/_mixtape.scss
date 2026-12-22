@@ -1,0 +1,17 @@
+.mixtape {
+  background-color: var(--bg-hover);
+
+  &__tracklist {
+    margin-inline-start: 1.5rem;
+    font-size: var(--font-s);
+    line-height: 1.6;
+    padding-top: var(--space-xs);
+    color: var(--text-secondary);
+    margin-block-start: var(--space-xs);
+    margin-block-end: var(--space-s);
+  }
+
+  &__track {
+    margin-bottom: var(--space-xs);
+  }
+}

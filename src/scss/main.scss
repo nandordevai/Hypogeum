@@ -1,2 +1,134 @@
 @use 'variables';
+@use 'defaults';
+@use 'header';
+@use 'column';
+@use 'card';
+@use 'footer';
+@use 'page';
+@use 'mixtape';
+@use 'drone';
+@use 'theme-toggle';
 
+.nav-controls {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  transition: color 0.2s ease;
+}
+
+.icon-btn:hover {
+  color: var(--text-primary);
+}
+
+.masonry-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+// tablet
+@media (max-width: 1200px) {
+  .masonry-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .column:nth-child(2) {
+    border-right: none;
+  }
+  .column:nth-child(3) {
+    border-top: var(--border-width) solid var(--border-color);
+  }
+  .column:nth-child(4) {
+    border-top: var(--border-width) solid var(--border-color);
+  }
+}
+
+// mobile
+@media (max-width: 768px) {
+  .header__tagline {
+    display: none;
+  }
+
+  .header__sub-masthead {
+    font-size: var(--font-xs);
+  }
+
+  .header__nav {
+    font-size: var(--font-xs);
+  }
+
+  .header__nav-links {
+    gap: 0;
+  }
+
+  .header__nav-links a {
+    padding-inline: var(--space-s);
+  }
+
+  .header__controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .footer__link {
+    font-size: var(--font-xs);
+  }
+
+  .masonry-container {
+    grid-template-columns: 1fr;
+  }
+  .column {
+    border-right: none !important;
+    border-bottom: var(--border-width) solid var(--border-color);
+  }
+  .column:last-child {
+    border-bottom: none;
+  }
+  .sub-masthead {
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+    text-align: center;
+  }
+  .main-nav {
+    flex-direction: column;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 14px 18px;
+  }
+  .top-bar {
+    flex-direction: column;
+    gap: var(--space-m);
+    align-items: flex-start;
+  }
+  .top-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+  footer {
+    flex-direction: column;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  footer div:last-child {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  footer a {
+    margin-left: 0;
+    margin-right: 14px;
+  }
+}
