@@ -44,7 +44,7 @@ export default function (config) {
 
     config.addShortcode('mixcloud', (url) => {
         const parts = url.split('/').filter(item => item !== '');
-        return `<iframe height="120" src="https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&light=1&feed=%2F${parts[2]}%2F${parts[3]}%2F" allow="encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;" ></iframe>`
+        return `<iframe width="100%" height="130" src="https://player-widget.mixcloud.com/widget/iframe/?26=1&hide_cover=1&hide_artwork=1&feed=%2F${parts[2]}%2F${parts[3]}%2F" allow="encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;" ></iframe>`
     });
 
     config.addShortcode('bandcamp', async (url) => {
@@ -66,6 +66,14 @@ export default function (config) {
         return `<iframe class="youtube" src="${src}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
     });
 
+    config.addPairedShortcode('tracklist', (items) => {
+        return `
+        <ol class="mixtape__tracklist">
+            ${items.trim().split('\n').map(line => `<li class="mixtape__track">${line}</li>`).join('')}
+        </ol>
+        `;
+    });
+
     // collection
 
     config.addCollection('menu', (collection) => {
@@ -83,6 +91,10 @@ export default function (config) {
     });
 
     config.addCollection('mixtapes', (collection) => {
+        console.log(collection.getAll()
+            .filter(item => item.data.column === 'Mixtape')
+            .sort((a, b) => a.data.date - b.data.date)
+            .slice(0, 1));
         return collection.getAll()
             .filter(item => item.data.column === 'Mixtape')
             .sort((a, b) => a.data.date - b.data.date)

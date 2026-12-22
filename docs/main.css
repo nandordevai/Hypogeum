@@ -85,6 +85,10 @@ a:active {
   color: var(--accent-color);
 }
 
+iframe {
+  border: 0;
+}
+
 .header {
   padding-block-start: var(--space-m);
   padding-inline: var(--space-m);
