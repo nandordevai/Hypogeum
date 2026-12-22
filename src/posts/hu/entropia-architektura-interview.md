@@ -1,8 +1,8 @@
 ---
-title: "„Kilépünk az esetlegesség erődjéből” – Entrópia Architektúra interjú"
-tags:
-    - interview
+title: "„Kilépünk az esetlegesség erődjéből”"
+tags: post
 date: 2025-12-12t20:45:00.0+01:00
+column: Interviews
 ---
  **This interview can also be read [in English](/posts/entropia-architektura-interview/)**
 

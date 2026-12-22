@@ -1,9 +1,8 @@
 ---
 title: "Buried Finds #1"
-tags:
-  - post
-  - buried-finds
+tags: post
 date: 2026-03-22 19:00:00 +01:00
+column: 'Buried Finds'
 ---
 
 Welcome to the first installment of the new column, Buried Finds. Here, we look backward in time, digging deeper into the ground. I’ll recommend a few older releases in each post.

@@ -1,9 +1,8 @@
 ---
-title: "“Stepping out of the fortress of randomness” – Entrópia Architektúra interview"
-tags:
-    - post
-    - interview
+title: "“Stepping out of the fortress of randomness”"
+tags: post
 date: 2025-12-12t20:45:00.0+01:00
+column: Interviews
 ---
 **Ez az interjú [magyarul is olvasható](/posts/hu/entropia-architektura-interview/).**
 

@@ -5,4 +5,17 @@
 {% endblock %}
 
 {% block content %}
+<main class="page">
+    <div class="page__header">{{ column }}</div>
+    <h1>{{ title }}</h1>
+
+    {{ content | safe }}
+
+    <div class="page__footer">
+      {{ date.toLocaleString('en-GB', {
+        year: 'numeric', month: 'long', day: 'numeric', hour: 'numeric', minute: 'numeric'
+      }) }}
+    </div>
+
+</main>
 {% endblock %}

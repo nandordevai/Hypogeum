@@ -92,6 +92,15 @@ iframe {
   border: 0;
 }
 
+img {
+  max-width: 100%;
+}
+
+iframe.youtube {
+  width: 80%;
+  aspect-ratio: 16/9;
+}
+
 .header {
   padding-block-start: var(--space-m);
   padding-inline: var(--space-m);
@@ -285,7 +294,8 @@ iframe {
 .page p {
   margin-block-end: var(--space-s);
 }
-.page__title, .page__subtitle {
+.page h1,
+.page h2 {
   font-family: var(--font-serif);
   line-height: 1.25;
   font-weight: 700;
@@ -293,19 +303,42 @@ iframe {
   letter-spacing: 0.05em;
   color: var(--text-primary);
 }
-.page__title {
+.page h1 {
   font-size: var(--font-2xl);
-  margin-block-start: var(--space-l);
+  margin-block-start: var(--space-s);
   margin-block-end: var(--space-m);
 }
-.page__subtitle {
+.page h2 {
   font-size: var(--font-l);
   margin-block-start: var(--space-m);
   margin-block-end: var(--space-s);
 }
 .page__last-update {
   font-family: var(--font-mono);
-  font-size: var(--font-xs);
+  font-size: var(--font-s);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-color);
+}
+.page__header {
+  font-family: var(--font-mono);
+  font-size: var(--font-s);
+  text-transform: uppercase;
+  color: var(--accent-color);
+  margin-block-end: var(--space-s);
+}
+.page__header::before {
+  content: "// ";
+}
+.page__footer {
+  margin-top: auto;
+  padding-top: var(--space-s);
+  border-top: var(--border-width) dashed var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: var(--font-s);
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--accent-color);

@@ -37,3 +37,12 @@ a:active {
 iframe {
   border: 0;
 }
+
+img {
+  max-width: 100%;
+}
+
+iframe.youtube {
+  width: 80%;
+  aspect-ratio: 16/9;
+}

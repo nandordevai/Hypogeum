@@ -8,7 +8,7 @@
 <section class="column">
 
   {% for post in column %}
-  <a href="#" class="card">
+  <a href="{{ post.url }}" class="card">
     <div class="card__header">{{ post.data.column }}</div>
     <h2 class="card__title {{ 'card__title--lg' if post.data.featured }}">{{ post.data.title }}</h2>
     <p class="card__excerpt">
@@ -30,7 +30,7 @@
     <div class="card__header">Mixtapes</div>
     <h2 class="card__title">{{ collections.mixtapes[0].data.title }}</h2>
 
-    {{ collections.mixtapes[0].content | safe }}
+    {{ collections.mixtapes[0].rawInput | renderContent('njk,md') | safe }}
 
     <div class="card__footer">
       {{ collections.mixtapes[0].data.date.toLocaleString('en-GB', {

@@ -9,8 +9,8 @@
     margin-block-end: var(--space-s);
   }
 
-  &__title,
-  &__subtitle {
+  h1,
+  h2 {
     font-family: var(--font-serif);
     line-height: 1.25;
     font-weight: 700;
@@ -19,13 +19,13 @@
     color: var(--text-primary);
   }
 
-  &__title {
+  h1 {
     font-size: var(--font-2xl);
-    margin-block-start: var(--space-l);
+    margin-block-start: var(--space-s);
     margin-block-end: var(--space-m);
   }
 
-  &__subtitle {
+  h2 {
     font-size: var(--font-l);
     margin-block-start: var(--space-m);
     margin-block-end: var(--space-s);
@@ -33,7 +33,33 @@
 
   &__last-update {
     font-family: var(--font-mono);
-    font-size: var(--font-xs);
+    font-size: var(--font-s);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent-color);
+  }
+
+  &__header {
+    font-family: var(--font-mono);
+    font-size: var(--font-s);
+    text-transform: uppercase;
+    color: var(--accent-color);
+    margin-block-end: var(--space-s);
+
+    &::before {
+      content: '// ';
+    }
+  }
+
+  &__footer {
+    margin-top: auto;
+    padding-top: var(--space-s);
+    border-top: var(--border-width) dashed var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--font-mono);
+    font-size: var(--font-s);
     text-transform: uppercase;
     letter-spacing: 0.08em;
     color: var(--accent-color);
