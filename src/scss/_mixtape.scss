@@ -1,5 +1,10 @@
 .mixtape {
-  background-color: var(--bg-hover);
+  background-image: linear-gradient(
+    to bottom,
+    var(--bg-hover),
+    var(--bg-hover) 70%,
+    transparent
+  );
 
   &__tracklist {
     margin-inline-start: 1.5rem;

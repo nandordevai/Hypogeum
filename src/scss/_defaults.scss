@@ -46,3 +46,8 @@ iframe.youtube {
   width: 80%;
   aspect-ratio: 16/9;
 }
+
+iframe.bandcamp {
+  margin-block-end: var(--space-m);
+  margin-block-start: var(--space-xs);
+}
