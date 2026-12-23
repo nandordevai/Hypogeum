@@ -1,9 +1,8 @@
 ---
 title: "Unearthed #10"
 date: 2025-11-23t20:00:00.0+01:00
-tags:
-    - post
-    - unearthed
+tags: post
+column: Unearthed
 ---
 
 Welcome to Unearthed #10. In this week’s recommendation: TeHÔM remixes, The Grey Lake, Insectarium & The Black Monolith and others.

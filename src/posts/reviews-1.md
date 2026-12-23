@@ -1,7 +1,8 @@
 ---
 title: 'Reviews #1'
-tags: [post, reviews]
+tags: post
 date: 2026-11-12 19:00:00 +01:00
+column: Reviews
 ---
 
 I have two long-overdue reviews in the queue – apologies to the artists. Let’s dive into the records and see what makes them great and interesting.

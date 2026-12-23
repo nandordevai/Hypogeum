@@ -2,26 +2,46 @@
 pagination:
     data: collections.archive
     alias: posts
-    size: 10
+    size: 12
 ---
 
 {% extends '_layouts/base.njk' %}
 
 {% block content %}
-<main class="content archive">
-    {%- for post in posts -%}
-    {%- endfor -%}
 
+  <main class="masonry-container">
+
+  {% for column in range(0, 4) %}
+    <section class="column">
+
+    {% for item in range(0, 3) %}
+      {% set post = posts[column * 3 + item] %}
+      {% if post %}
+        <a href="{{ post.url }}" class="card">
+          <div class="card__header">{{ post.data.column }}</div>
+          <h2 class="card__title {{ 'card__title--lg' if post.data.featured }}">{{ post.data.title }}</h2>
+          <p class="card__excerpt">
+            {{ post.data.page.excerpt | markdown | safe }}
+          </p>
+          <div class="card__footer">
+            {{ post.data.date | formatDate }}
+          </div>
+        </a>
+      {% endif %}
+    {% endfor %}
+
+    </section>
+  {% endfor %}
+
+  </main>
+
+  <div class="pagination">
     {% if pagination.href.previous %}
-        <a href="{{ pagination.href.previous }}">Previous {{ pagination.size }}</a>
-    {% else %}
-        Previous {{ pagination.size }}
+        <a class="pagination__link" href="{{ pagination.href.previous }}">Newer posts</a>
     {% endif %}
     {% if pagination.href.next %}
-        <a href="{{ pagination.href.next }}">Next {{ pagination.size }}</a>
-    {% else %}
-        Next {{ pagination.size }}
+        <a class="pagination__link" href="{{ pagination.href.next }}">Older posts</a>
     {% endif %}
+  </div>
 
-</main>
 {% endblock %}

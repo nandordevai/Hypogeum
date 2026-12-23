@@ -1,10 +1,13 @@
 ---
 title: "Unearthed #15"
-tags:
-  - post
-  - unearthed
+tags: post
+column: Unearthed
 date: 2026-02-11 20:00:00 +01:00
 ---
+New releases, Nacht Radio mixtape and a playlist from This Is Darkness.
+
+<!-- more -->
+
 # New releases
 
 Let’s kick things off with two standout industrial albums. First up is **WIELORYB** with **God's Final Breath**. It opens with a heavy rhythmic noise track and never lets up. It’s as harsh and pounding as a machine, backed by a dense, dark atmosphere.

@@ -4,7 +4,9 @@ import * as sass from "sass";
 import { readFileSync, writeFileSync } from 'fs';
 import { EleventyRenderPlugin } from '@11ty/eleventy';
 import { fileURLToPath } from 'node:url';
+import markdownIt from "markdown-it";
 
+const md = new markdownIt({ html: true });
 const bandcamp = JSON.parse(readFileSync('./_data/bandcamp.json'));
 const isProduction = process.env.ELEVENTY_RUN_MODE === 'build';
 
@@ -35,9 +37,27 @@ export default function (config) {
         return currentUrl.startsWith(targetUrl);
     });
 
+    config.addFilter('markdown', (content) => {
+        return content ? md.renderInline(content) : '';
+    });
+
+    config.addFilter('formatDate', (content) => {
+        return content?.toLocaleString(
+            'en-GB',
+            {
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric',
+            }
+        );
+    });
+
     // preprocessor
 
     config.addPreprocessor('drafts', 'md', (data, _content) => {
+        if (data.draft) {
+            console.log(data.page.inputPath, { isProduction, draft: data.draft });
+        }
         if (data.draft && isProduction) {
             return false;
         }
@@ -85,21 +105,25 @@ export default function (config) {
     config.addCollection('indexFeatured', (collection) => {
         const columns = [];
         for (let i = 0; i < 3; i++) {
-            columns[i] = collection.getAll()
-                .filter(item => item.data.indexCol === i + 1)
-                .sort((a, b) => a.data.indexPos - b.data.indexPos);
+            columns[i] = collection.getAllSorted()
+                .reverse()
+                .filter(item => item.data.indexCol === i + 1);
         }
         return columns;
     });
 
     config.addCollection('mixtapes', (collection) => {
-        return collection.getAll()
+        return collection.getAllSorted()
+            .reverse()
             .filter(item => item.data.column === 'Mixtape')
-            .sort((a, b) => a.data.date - b.data.date)
             .slice(0, 1);
     });
 
-    // TODO: archive
+    config.addCollection('archive', (collection) => {
+        return collection.getFilteredByTags('post')
+            .reverse()
+            .filter(item => item.data.indexCol === undefined);
+    });
 
     // extension
 

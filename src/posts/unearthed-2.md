@@ -1,10 +1,13 @@
 ---
 title: "Unearthed #2"
-tags:
-    - post
-    - unearthed
+tags: post
 date: 2025-07-20t21:00:00.0+02:00
+column: Unearthed
 ---
+
+New releases and older albums in this Unearthed.
+
+<!-- more -->
 
 # New Releases
 

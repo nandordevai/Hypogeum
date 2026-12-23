@@ -1,10 +1,13 @@
 ---
 title: "Unearthed #7"
 date: 2025-09-14t20:45:00.0+02:00
-tags:
-    - post
-    - unearthed
+tags: post
+column: Unearthed
 ---
+
+Dark ambient, neoclassical and apocalyptic folk releases in this **Unearthed**.
+
+<!-- more -->
 
 Astoreth & Forestaal deliver a nearly forty-minute improvisation, a musical ritual built from drones and vocals.
 

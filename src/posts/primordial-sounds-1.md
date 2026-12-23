@@ -1,7 +1,8 @@
 ---
 title: 'Primordial Sounds #1'
-tags: ['post', 'primordial sounds']
+tags: post
 date: 2026-11-12 19:00:00 +01:00
+column: 'Primordial Sounds'
 ---
 
 I started a couple of new columns in this issue. This one was my oldest idea: let’s go through the most important albums of the dark underground genres. In Primordial Sounds I will recommend a couple of records, along with some information on why they are important.

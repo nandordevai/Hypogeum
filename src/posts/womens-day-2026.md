@@ -1,7 +1,8 @@
 ---
 title: 'Female Producers in Dark Ambient'
-tags: ['post', 'women’s day']
+tags: post
 date: 2026-03-08 12:30:00 +01:00
+column: Miscellanea
 ---
 
 I realized that I wasn’t paying enough attention to actively seeking out and promoting female producers in this genre. This post is an attempt to remedy that – please listen to these artists and support them. Art always needs every voice, every viewpoint, and every experience to remain relevant to our lives.

@@ -1,9 +1,8 @@
 ---
 title: Hradby Samoty festival in Bratislava
 date: 2025-10-22t19:30:00.0+02:00
-tags:
-    - post
-    - events
+tags: post
+column: Events
 ---
 
 From [their website](https://www.hradbysamoty.org): “Hradby Samoty (Walls of Solitude) is a festival which focuses on audiovisual projects from genres such as dark ambient, dark folk, drone, industrial and noise.”

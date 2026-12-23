@@ -107,6 +107,12 @@ iframe.bandcamp {
   margin-block-start: var(--space-xs);
 }
 
+hr {
+  margin-block-end: var(--space-s);
+  border: none;
+  border-block-start: var(--border-width) solid var(--border-color);
+}
+
 .header {
   padding-block-start: var(--space-m);
   padding-inline: var(--space-m);
@@ -418,6 +424,14 @@ iframe.bandcamp {
   border-block-start: var(--border-width) solid var(--border-color);
   padding-block-start: var(--space-m);
 }
+.pagination {
+  padding: var(--space-m);
+  width: 100%;
+  display: flex;
+  gap: var(--space-m);
+  justify-content: center;
+}
+
 .nav-controls {
   display: flex;
   align-items: center;

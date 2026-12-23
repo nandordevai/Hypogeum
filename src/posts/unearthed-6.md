@@ -1,12 +1,13 @@
 ---
 title: "Unearthed #6"
 date: 2025-09-02t22:20:00.0+02:00
-tags:
-    - post
-    - unearthed
+tags: post
+column: Unearthed
 ---
 
 First up is the debut album from Kristof Bathory (Dawn of Ashes) and his new dark ambient side project, Bleak Haven. Oblivion dives into dark space ambient territory with subtle hints of horror.
+
+<!-- more -->
 
 {% bandcamp 'https://darkodysseyrecords.bandcamp.com/album/oblivion' %}
 

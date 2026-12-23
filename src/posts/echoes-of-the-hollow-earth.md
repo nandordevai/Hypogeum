@@ -7,4 +7,6 @@ column: Miscellanea
 
 New Cryo Chamber release: Echoes of the Hollow Earth.
 
+<!-- more -->
+
 {% bandcamp 'https://cryochamber.bandcamp.com/album/echoes-of-the-hollow-earth' %}

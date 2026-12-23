@@ -1,10 +1,13 @@
 ---
 title: "Unearthed #3"
-tags:
-    - post
-    - unearthed
 date: 2025-07-28t18:00:00.0+02:00
+tags: post
+column: Unearthed
 ---
+
+My recommendations of new and older releases.
+
+<!-- more -->
 
 # New releases
 

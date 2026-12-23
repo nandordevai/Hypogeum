@@ -1,8 +1,7 @@
 ---
 title: "Unearthed #13 (part 1)"
-tags:
-    - post
-    - unearthed
+tags: post
+column: Unearthed
 date: 2025-12-22t11:00:00.0+01:00
 ---
 

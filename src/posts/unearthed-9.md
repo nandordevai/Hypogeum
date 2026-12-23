@@ -1,10 +1,13 @@
 ---
 title: "Unearthed #9"
 date: 2025-11-02t18:50:00.0+01:00
-tags:
-    - post
-    - unearthed
+tags: post
+column: Unearthed
 ---
+
+Mixtapes and new releases.
+
+<!-- more -->
 
 # New Releases
 

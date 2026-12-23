@@ -9,6 +9,7 @@
 @use 'drone';
 @use 'theme-toggle';
 @use 'profile';
+@use 'pagination';
 
 .nav-controls {
   display: flex;

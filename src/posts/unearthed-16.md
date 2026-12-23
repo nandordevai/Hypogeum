@@ -1,10 +1,12 @@
 ---
 title: "Unearthed #16"
-tags:
-  - post
-  - unearthed
+tags: post
+column: Unearthed
 date: 2026-03-07 18:30:00 +01:00
 ---
+From now on I will only recommend new releases in **Unearthed**, as there’s a lot to review. Older albums will get their own column soon.
+
+<!-- more -->
 
 **Dronny Darko**’s new album, **Dark Shadows Across a Disordered Mind**, was released on February 10. Full of drifting drones and isolationist soundscapes, it is my first recommendation among recent releases.
 

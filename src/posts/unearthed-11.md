@@ -1,15 +1,14 @@
 ---
 title: "Unearthed #11"
-tags:
-    - post
-    - unearthed
+tags: post
+column: Unearthed
 date: 2025-12-01t22:10:00.0+01:00
 ---
 With the exam period approaching, I unfortunately have less time to cover new releases. Still, you can expect a few short reviews, and I’m also working on some bigger things — the first interviews are coming to Hypogeum! The debut one will be with Entrópia Architektúra, a Hungarian band whose genre-defying rock I can’t help but think of as ritual. If for no other reason, just so I can include them here…
 
-But now, let’s get back to our usual dark ambient releases.
-
 <!-- more -->
+
+But now, let’s get back to our usual dark ambient releases.
 
 # New releases
 

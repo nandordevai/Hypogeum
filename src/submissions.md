@@ -44,6 +44,6 @@ By submitting music for consideration, you grant **Hypogeum** permission to use 
 
 All rights remain strictly with the original creators or their respective labels.
 
-sIf you are a copyright holder and wish to have your content removed – or if a distribution agreement has changed – please reach out via the [contact page](/contact). I respect artist autonomy and will process removal requests promptly.
+If you are a copyright holder and wish to have your content removed – or if a distribution agreement has changed – please reach out via the [contact page](/contact). I respect artist autonomy and will process removal requests promptly.
 
 <p class="page__last-update">Last updated: December 22, 2026</p>

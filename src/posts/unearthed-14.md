@@ -1,15 +1,15 @@
 ---
 title: "Unearthed #14"
-tags:
-  - post
-  - unearthed
+tags: post
+column: Unearthed
 date: 2026-02-02t23:00:00.0+01:00
 ---
-# New releases
 
 Welcome to the first Unearthed of 2026 to feature albums actually released this year.
 
 <!-- more -->
+
+# New releases
 
 Our first selection is **Echoes from the Void of Time** by **Torus Dome**. It’s a half-hour dark ambient piece built on slow-moving drones and eerie choirs; the atmosphere is excellent.
 

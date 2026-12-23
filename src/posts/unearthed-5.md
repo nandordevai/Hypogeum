@@ -1,12 +1,13 @@
 ---
 title: "Unearthed #5"
-tags:
-    - post
-    - unearthed
+tags: post
+column: Unearthed
 date: 2025-08-25t14:20:00.0+02:00
 ---
 
 In the first Unearthed after the summer break, we’re tuning in to the collaboration between Kloob and Onasander on their album Goês. Its slow, pulsing drones conjure the spirit of the dead in the final chapter of the Witchcraft trilogy.
+
+<!-- more -->
 
 {% bandcamp 'https://winter-light.bandcamp.com/album/go-s' %}
 

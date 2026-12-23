@@ -51,3 +51,9 @@ iframe.bandcamp {
   margin-block-end: var(--space-m);
   margin-block-start: var(--space-xs);
 }
+
+hr {
+  margin-block-end: var(--space-s);
+  border: none;
+  border-block-start: var(--border-width) solid var(--border-color);
+}

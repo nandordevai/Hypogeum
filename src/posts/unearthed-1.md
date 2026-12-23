@@ -1,10 +1,13 @@
 ---
 title: "Unearthed #1"
-tags:
-    - post
-    - unearthed
+tags: post
 date: 2025-07-06t20:24:00.0+02:00
+column: Unearthed
 ---
+
+Welcome to **Unearthed**, a column where I share some of my favourite dark ambient releases.
+
+<!-- more -->
 
 # Infinity beckons the stars to black by insectarium
 

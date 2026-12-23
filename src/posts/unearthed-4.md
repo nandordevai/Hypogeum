@@ -1,12 +1,13 @@
 ---
 title: "Unearthed #4"
-tags:
-    - post
-    - unearthed
+tags: post
+column: Unearthed
 date: 2025-08-07t20:00:00.0+02:00
 ---
 
 Two weeks’ worth of recommendations are coming out together this time — I’ve slowed down a bit; it’s summer, it’s hot, that’s how it is. In return, I tried to gather enough so that you’ll have something to listen to for an entire vacation.
+
+<!-- more -->
 
 To start, here’s Oneirich’s new mixtape — less ambient, more pulsing, travel-like rhythmic tracks:
 
