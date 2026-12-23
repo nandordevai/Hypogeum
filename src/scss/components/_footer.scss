@@ -1,3 +1,5 @@
+@use '../breakpoints' as *;
+
 .footer {
   padding-block: var(--space-l);
   padding-inline: var(--space-m);

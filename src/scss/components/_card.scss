@@ -1,3 +1,5 @@
+@use '../breakpoints' as *;
+
 .card {
   padding: var(--space-m);
   border-bottom: var(--border-width) solid var(--border-color);
@@ -26,6 +28,10 @@
     text-transform: uppercase;
     color: var(--accent-color);
     margin-block-end: var(--space-s);
+
+    @include respond-to('md') {
+      font-size: var(--font-s);
+    }
 
     &::before {
       content: '// ';
