@@ -6,10 +6,14 @@
   justify-content: space-between;
   align-items: center;
   font-family: var(--font-mono);
-  font-size: var(--font-s);
+  font-size: var(--font-xs);
   letter-spacing: 0.08em;
   color: var(--text-muted);
   text-transform: uppercase;
+
+  @include respond-to('md') {
+    font-size: var(--font-s);
+  }
 
   &__link {
     color: var(--text-secondary);

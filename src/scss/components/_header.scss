@@ -1,3 +1,5 @@
+@use '../breakpoints' as *;
+
 .header {
   padding-block-start: var(--space-m);
   padding-inline: var(--space-m);
@@ -11,8 +13,8 @@
   &::before {
     content: "";
     position: absolute;
-    top: 52%;
     left: 50%;
+    top: 55%;
     transform: translate(-50%, -50%);
     width: 50%;
     height: 50%;
@@ -25,11 +27,14 @@
     opacity: var(--logo-opacity);
     mix-blend-mode: var(--logo-blend);
     filter: brightness(var(--logo-brightness));
+
+    @include respond-to('md') {
+      top: 52%;
+    }
   }
 
   &__top {
     letter-spacing: 0.14em;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -39,6 +44,7 @@
     font-size: var(--font-s);
     text-transform: uppercase;
 
+    // FIXME:
     * {
       display: flex;
       gap: var(--space-l);
@@ -57,16 +63,22 @@
 
   &__sub-masthead {
     letter-spacing: 0.14em;
-
     font-family: var(--font-mono);
-    font-size: var(--font-m);
+    font-size: var(--font-xs);
     font-weight: normal;
+
+    @include respond-to('md') {
+      font-size: var(--font-s);
+    }
+
+    @include respond-to('lg') {
+      font-size: var(--font-m);
+    }
   }
 
   &__title {
     letter-spacing: 0.28em;
     margin-right: -0.28em;
-
     font-family: var(--font-serif);
     font-size: clamp(2.5rem, 5.5vw, 6rem);
     font-weight: 800;
@@ -77,35 +89,71 @@
 
   &__nav {
     letter-spacing: 0.14em;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding-block: var(--space-s);
     font-family: var(--font-mono);
-    font-size: var(--font-m);
+    font-size: var(--font-xs);
+
+    @include respond-to('md') {
+      font-size: var(--font-s);
+    }
+
+    @include respond-to('lg') {
+      font-size: var(--font-m);
+    }
   }
 
   &__nav-links {
     display: flex;
     list-style: none;
-    gap: var(--space-s);
     text-transform: uppercase;
 
-    a {
-      color: var(--text-secondary);
-      text-decoration: none;
-      transition: all 0.2s ease;
-      position: relative;
-      padding-block: var(--space-xs);
-      padding-inline: var(--space-m);
-      border-radius: var(--space-xs);
+    @include respond-to('sm') {
+      gap: 0;
+    }
 
-      &:hover,
-      &.active {
-        color: var(--text-primary);
-        background-color: var(--bg-hover);
-      }
+    @include respond-to('md') {
+      gap: var(--space-s);
+    }
+  }
+
+  &__nav-link {
+    color: var(--text-secondary);
+    text-decoration: none !important;
+    transition: all 0.2s ease;
+    position: relative;
+    padding-block: var(--space-xs);
+    padding-inline: var(--space-s);
+    border-radius: var(--space-xs);
+
+    @include respond-to('md') {
+      padding-inline: var(--space-m);
+    }
+
+    &:hover,
+    &.active {
+      color: var(--text-primary);
+      background-color: var(--bg-hover);
+    }
+  }
+
+  &__tagline {
+    display: none;
+
+    @include respond-to('md') {
+      display: initial;
+    }
+  }
+
+  &__controls {
+    width: 100%;
+    justify-content: space-between;
+
+    @include respond-to('md') {
+      width: initial;
+      justify-content: flex-start;
     }
   }
 }

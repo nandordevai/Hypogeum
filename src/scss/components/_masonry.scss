@@ -1,0 +1,21 @@
+@use '../breakpoints' as *;
+
+.masonry {
+  display: grid;
+
+  @include respond-to('sm') {
+    grid-template-columns: 1fr;
+  }
+
+  @include respond-to('md') {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include respond-to('lg') {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  @include respond-to('xl') {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
