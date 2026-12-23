@@ -8,10 +8,10 @@
   color: inherit;
 
   &:hover {
-    background-image: linear-gradient(
-      to bottom,
+    background-image: radial-gradient(
+      circle at 25% 0,
       var(--bg-hover),
-      var(--bg-hover) 70%,
+      var(--bg-hover) 60%,
       transparent
     );
   }

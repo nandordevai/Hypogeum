@@ -3,6 +3,7 @@ import path from "node:path";
 import * as sass from "sass";
 import { readFileSync, writeFileSync } from 'fs';
 import { EleventyRenderPlugin } from '@11ty/eleventy';
+import { fileURLToPath } from 'node:url';
 
 const bandcamp = JSON.parse(readFileSync('./_data/bandcamp.json'));
 const isProduction = process.env.ELEVENTY_RUN_MODE === 'build';
@@ -122,7 +123,8 @@ export default function (config) {
                     'src/scss'
                 ]
             });
-            this.addDependencies(inputPath, result.loadedUrls);
+            const dependencies = result.loadedUrls.map((url) => fileURLToPath(url));
+            this.addDependencies(inputPath, dependencies);
             return async () => result.css;
         },
     });

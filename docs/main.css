@@ -222,7 +222,7 @@ iframe.bandcamp {
   color: inherit;
 }
 .card:hover {
-  background-image: linear-gradient(to bottom, var(--bg-hover), var(--bg-hover) 70%, transparent);
+  background-image: radial-gradient(circle at 25% 0, var(--bg-hover), var(--bg-hover) 60%, transparent);
 }
 .card:last-child {
   border-bottom: none;

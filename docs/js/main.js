@@ -27,6 +27,5 @@ themeBtn.addEventListener('click', () => {
 
 
 document.addEventListener('DOMContentLoaded', () => {
-  console.log(localStorage.getItem('theme'))
   themeModeText.textContent = localStorage.getItem('theme') ?? 'dark';
 });
