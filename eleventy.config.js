@@ -108,20 +108,10 @@ export default function (config) {
 
     // collection
 
-    config.addCollection('indexFeatured_', (collection) => {
-        const columns = [];
-        for (let i = 0; i < 3; i++) {
-            columns[i] = collection.getAllSorted()
-                .reverse()
-                .filter(item => item.data.indexCol === i + 1);
-        }
-        return columns;
-    });
-
     config.addCollection('indexFeatured', (collection) => {
         const posts = collection.getAllSorted()
             .reverse()
-            .filter(item => item.data.indexCol !== undefined);
+            .filter(item => item.data.featured);
         return posts;
     });
 
@@ -135,7 +125,7 @@ export default function (config) {
     config.addCollection('archive', (collection) => {
         return collection.getFilteredByTags('post')
             .reverse()
-            .filter(item => item.data.indexCol === undefined);
+            .filter(item => item.data.featured === undefined);
     });
 
     // extension

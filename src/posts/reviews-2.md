@@ -2,8 +2,7 @@
 title: 'Album Reviews: Ominomo, lost xmas, In Praise Of Darkness'
 tags: post
 date: 2026-11-12 19:00:00 +01:00
-indexCol: 1
-indexPos: 2
+featured: true
 column: Reviews
 ---
 
