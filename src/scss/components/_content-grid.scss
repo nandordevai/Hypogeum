@@ -1,6 +1,6 @@
 @use '../breakpoints' as *;
 
-.masonry {
+.content-grid {
   display: grid;
 
   @include respond-to('sm') {

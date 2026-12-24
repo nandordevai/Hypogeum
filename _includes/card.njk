@@ -1,0 +1,12 @@
+<a href="{{ post.url }}" class="card">
+  <div class="card__header">{{ post.data.column }}</div>
+  <h2 class="card__title {{ 'card__title--lg' if post.data.featured }}">{{ post.data.title }}</h2>
+  <p class="card__excerpt">
+    {{ post.data.page.excerpt | markdown | safe }}
+  </p>
+  <div class="card__footer">
+    {{ post.data.date.toLocaleString('en-GB', {
+      year: 'numeric', month: 'long', day: 'numeric', hour: 'numeric', minute: 'numeric'
+    }) }}
+  </div>
+</a>

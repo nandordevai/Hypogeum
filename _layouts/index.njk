@@ -2,42 +2,20 @@
 
 {% block content %}
 
-<main class="masonry">
+<main class="content-grid">
 
 {% for column in collections.indexFeatured %}
 <section class="column">
 
   {% for post in column %}
-  <a href="{{ post.url }}" class="card">
-    <div class="card__header">{{ post.data.column }}</div>
-    <h2 class="card__title {{ 'card__title--lg' if post.data.featured }}">{{ post.data.title }}</h2>
-    <p class="card__excerpt">
-      {{ post.data.page.excerpt }}
-    </p>
-    <div class="card__footer">
-      {{ post.data.date.toLocaleString('en-GB', {
-        year: 'numeric', month: 'long', day: 'numeric', hour: 'numeric', minute: 'numeric'
-      }) }}
-    </div>
-  </a>
+    {% include 'card.njk' %}
   {% endfor %}
 
 </section>
 {% endfor %}
 
 <section>
-  <div class="card mixtape">
-    <div class="card__header">Mixtapes</div>
-    <h2 class="card__title">{{ collections.mixtapes[0].data.title }}</h2>
-
-    {{ collections.mixtapes[0].rawInput | renderContent('njk,md') | safe }}
-
-    <div class="card__footer">
-      {{ collections.mixtapes[0].data.date.toLocaleString('en-GB', {
-        year: 'numeric', month: 'long', day: 'numeric', hour: 'numeric', minute: 'numeric'
-      }) }}
-    </div>
-  </div>
+  {% include 'mixtape.njk' %}
 </section>
 
 </main>

@@ -133,8 +133,8 @@
     }
 
     &:hover,
-    &.active {
-      color: var(--text-primary);
+    &--active {
+      color: var(--text-primary) !important;
       background-color: var(--bg-hover);
     }
   }

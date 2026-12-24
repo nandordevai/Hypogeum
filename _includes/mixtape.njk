@@ -1,0 +1,12 @@
+<div class="card mixtape">
+    <div class="card__header">Mixtapes</div>
+    <h2 class="card__title">{{ collections.mixtapes[0].data.title }}</h2>
+
+    {{ collections.mixtapes[0].rawInput | renderContent('njk,md') | safe }}
+
+    <div class="card__footer">
+      {{ collections.mixtapes[0].data.date.toLocaleString('en-GB', {
+        year: 'numeric', month: 'long', day: 'numeric', hour: 'numeric', minute: 'numeric'
+      }) }}
+    </div>
+  </div>
