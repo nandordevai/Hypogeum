@@ -1,0 +1,20 @@
+@use '../breakpoints' as *;
+
+.excerpts {
+  column-count: 1;
+  column-rule: var(--border-width) solid var(--border-color);
+  column-gap: 0;
+  border-inline-end: var(--border-width) solid var(--border-color);
+
+  @include respond-to('md') {
+    column-count: 1;
+  }
+
+  @include respond-to('lg') {
+    column-count: 2;
+  }
+
+  @include respond-to('xl') {
+    column-count: 3;
+  }
+}

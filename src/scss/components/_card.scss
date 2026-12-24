@@ -2,7 +2,7 @@
 
 .card {
   padding: var(--space-m);
-  border-bottom: var(--border-width) solid var(--border-color);
+  border-block-start: var(--border-width) solid var(--border-color);
   display: flex;
   flex-direction: column;
   transition: background-color 0.2s ease;
@@ -16,10 +16,6 @@
       var(--bg-hover) 60%,
       transparent
     );
-  }
-
-  &:last-child {
-    border-bottom: none;
   }
 
   &__header {

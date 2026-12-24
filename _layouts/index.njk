@@ -4,19 +4,16 @@
 
 <main class="content-grid">
 
-{% for column in collections.indexFeatured %}
-<section class="column">
+  <section class="excerpts">
+    {% for post in collections.indexFeatured %}
+      {% include 'card.njk' %}
+    {% endfor %}
 
-  {% for post in column %}
-    {% include 'card.njk' %}
-  {% endfor %}
+  </section>
 
-</section>
-{% endfor %}
-
-<section>
-  {% include 'mixtape.njk' %}
-</section>
+  <section>
+    {% include 'mixtape.njk' %}
+  </section>
 
 </main>
 

@@ -102,7 +102,7 @@ export default function (config) {
 
     // collection
 
-    config.addCollection('indexFeatured', (collection) => {
+    config.addCollection('indexFeatured_', (collection) => {
         const columns = [];
         for (let i = 0; i < 3; i++) {
             columns[i] = collection.getAllSorted()
@@ -110,6 +110,13 @@ export default function (config) {
                 .filter(item => item.data.indexCol === i + 1);
         }
         return columns;
+    });
+
+    config.addCollection('indexFeatured', (collection) => {
+        const posts = collection.getAllSorted()
+            .reverse()
+            .filter(item => item.data.indexCol !== undefined);
+        return posts;
     });
 
     config.addCollection('mixtapes', (collection) => {
