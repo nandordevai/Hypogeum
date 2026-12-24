@@ -313,10 +313,6 @@ hr {
   font-size: var(--font-s);
   text-transform: uppercase;
 }
-.header__top * {
-  display: flex;
-  gap: var(--space-l);
-}
 .header__masthead {
   padding-block: var(--space-m);
   border-bottom: var(--border-width) solid var(--border-color);
@@ -412,6 +408,8 @@ hr {
   }
 }
 .header__controls {
+  display: flex;
+  gap: var(--space-m);
   width: 100%;
   justify-content: space-between;
 }

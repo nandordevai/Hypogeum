@@ -42,12 +42,6 @@
     font-family: var(--font-mono);
     font-size: var(--font-s);
     text-transform: uppercase;
-
-    // FIXME:
-    * {
-      display: flex;
-      gap: var(--space-l);
-    }
   }
 
   &__masthead {
@@ -147,6 +141,8 @@
   }
 
   &__controls {
+    display: flex;
+    gap: var(--space-m);
     width: 100%;
     justify-content: space-between;
 
