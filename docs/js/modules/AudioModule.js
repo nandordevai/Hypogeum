@@ -8,7 +8,7 @@ export class AudioModule {
     }
 
     set gain(level) {
-        this.output.gain.value = level;
+        this.output.gain.setValueAtTime(level, this.ctx.currentTime);
     }
 
     connect(target, outputIndex = 0, inputIndex = 0) {

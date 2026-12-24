@@ -16,10 +16,8 @@
     (function () {
       try {
         const saved = localStorage.getItem("theme");
-        // Optional: fall back to system preference if nothing is saved
         const prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
         const theme = saved || (prefersLight ? "light" : "dark");
-
         document.documentElement.setAttribute("data-theme", theme);
       } catch (e) {}
     })();
@@ -30,7 +28,7 @@
   <header class="header">
 
     <div class="header__top">
-      <div class="header__tagline">Exploring the dark underground</div>
+      <div class="header__tagline tagline"><span class="tagline__slide-in">Exploring</span> <span class="tagline__appear">the dark underground</span></div>
       <div class="header__controls">
         <button class="drone-toggle" id="droneBtn" aria-label="Toggle Ambient Drone">
           <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" style="vertical-align: middle; margin-right: 4px;">
@@ -53,24 +51,23 @@
     </div>
 
     <nav class="header__nav">
-      <ul class="header__nav-links">
+      <div class="header__link-bg"></div>
+      
         
-          
-          <li><a class="header__nav-link " href="/">Index</a></li>
+        <a class="header__nav-link " href="/">Index</a>
+      
         
-          
-          <li><a class="header__nav-link header__nav-link--active" href="/archive">Archive</a></li>
+        <a class="header__nav-link header__nav-link--active" href="/archive">Archive</a>
+      
         
-          
-          <li><a class="header__nav-link " href="/about">About</a></li>
+        <a class="header__nav-link " href="/about">About</a>
+      
         
-          
-          <li><a class="header__nav-link " href="/contact">Contact</a></li>
+        <a class="header__nav-link " href="/contact">Contact</a>
+      
         
-          
-          <li><a class="header__nav-link " href="/submissions">Submissions</a></li>
-        
-      </ul>
+        <a class="header__nav-link " href="/submissions">Submissions</a>
+      
       <!-- <div class="nav-controls">
         <button class="icon-btn" aria-label="Search">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -95,120 +92,112 @@
 
   <section class="excerpts excerpts--archive">
     
-      <a href="/posts/unearthed-17/" class="card">
+      <a href="/posts/unearthed-2/" class="card">
   <div class="card__header">Unearthed</div>
-  <h2 class="card__title ">Unearthed #17</h2>
+  <h2 class="card__title ">Unearthed #2</h2>
   <p class="card__excerpt">
-    Lots of interesting releases in this <strong>Unearthed</strong>, from slow cosmic ambient to noise, horror and ritual.
+    
+New releases and older albums in this Unearthed.
 
 
   </p>
   <div class="card__footer">
-    19 March 2026
+    20 July 2025
   </div>
 </a>
 
     
-      <a href="/posts/buried-finds-1/" class="card">
-  <div class="card__header">Buried Finds</div>
-  <h2 class="card__title ">Buried Finds #1</h2>
-  <p class="card__excerpt">
-    
-Welcome to the first installment of the new column, Buried Finds. Here, we look backward in time, digging deeper into the ground. I’ll recommend a few older releases in each post.
-
-<!-- , with additional picks available in dedicated [Patreon posts](https://www.patreon.com/c/Hypogeum) for subscribers. -->
-
-
-  </p>
-  <div class="card__footer">
-    22 March 2026
-  </div>
-</a>
-
-    
-      <a href="/posts/buried-finds-2/" class="card">
-  <div class="card__header">Buried Finds</div>
-  <h2 class="card__title ">Enchantments from the Moon to the Arctics</h2>
-  <p class="card__excerpt">
-    
-Let’s continue the excavation from where we left off in the first post.
-
-
-  </p>
-  <div class="card__footer">
-    12 November 2026
-  </div>
-</a>
-
-    
-      <a href="/posts/mixtape-5/" class="card">
+      <a href="/posts/mixtape-2/" class="card">
   <div class="card__header">Mixtape</div>
-  <h2 class="card__title ">Mixtape #5 – Exodus of the Gods</h2>
+  <h2 class="card__title ">Hypogeum mixtape #2</h2>
   <p class="card__excerpt">
     
   </p>
   <div class="card__footer">
-    12 November 2026
+    11 July 2025
   </div>
 </a>
 
     
-      <a href="/posts/penumbra-1/" class="card">
-  <div class="card__header">Penumbra</div>
-  <h2 class="card__title ">Penumbra – Start of a new column</h2>
-  <p class="card__excerpt">
-    
-From time to time I encounter art that I’d really like to review or recommend to the readers of Hypogeum, even though it doesn’t belong to the musical genres I usually write about. It might be a different kind of music, or not even music at all; maybe fine arts or literature. This column will be the place for all these random recommendations and reviews. I hope every reader finds something interesting in these articles.
-
-
-  </p>
-  <div class="card__footer">
-    12 November 2026
-  </div>
-</a>
-
-    
-      <a href="/posts/primordial-sounds-1/" class="card">
-  <div class="card__header">Primordial Sounds</div>
-  <h2 class="card__title ">Primordial Sounds #1</h2>
-  <p class="card__excerpt">
-    
-I started a couple of new columns in this issue. This one was my oldest idea: let’s go through the most important albums of the dark underground genres. In Primordial Sounds I will recommend a couple of records, along with some information on why they are important.
-
-
-  </p>
-  <div class="card__footer">
-    12 November 2026
-  </div>
-</a>
-
-    
-      <a href="/posts/reviews-1/" class="card">
-  <div class="card__header">Reviews</div>
-  <h2 class="card__title ">Reviews #1</h2>
-  <p class="card__excerpt">
-    
-I have two long-overdue reviews in the queue – apologies to the artists. Let’s dive into the records and see what makes them great and interesting.
-
-
-  </p>
-  <div class="card__footer">
-    12 November 2026
-  </div>
-</a>
-
-    
-      <a href="/posts/unearthed-18/" class="card">
+      <a href="/posts/unearthed-1/" class="card">
   <div class="card__header">Unearthed</div>
-  <h2 class="card__title ">Unearthed #18</h2>
+  <h2 class="card__title ">Unearthed #1</h2>
   <p class="card__excerpt">
     
-In the previous Unearthed columns I reviewed and recommended new releases, but since more than half a year has passed since the last one, I’ll be a bit more lax with dates here.
+Welcome to <strong>Unearthed</strong>, a column where I share some of my favourite dark ambient releases.
 
 
   </p>
   <div class="card__footer">
-    12 November 2026
+    6 July 2025
+  </div>
+</a>
+
+    
+      <a href="/posts/cd-haul-2025-07-01/" class="card">
+  <div class="card__header">Miscellanea</div>
+  <h2 class="card__title ">Lustmord CD</h2>
+  <p class="card__excerpt">
+    
+&gt; “My music is not meant to be explained - only listened to as a means of exposing the sheer insignificance of our primitive thoughts and actions within the vast scale of the cosmos - a scale which we as a species are ill equipped to comprehend.”
+
+
+  </p>
+  <div class="card__footer">
+    1 July 2025
+  </div>
+</a>
+
+    
+      <a href="/posts/echoes-of-the-hollow-earth/" class="card">
+  <div class="card__header">Miscellanea</div>
+  <h2 class="card__title ">Echoes of the Hollow Earth</h2>
+  <p class="card__excerpt">
+    
+New Cryo Chamber release: Echoes of the Hollow Earth.
+
+
+  </p>
+  <div class="card__footer">
+    17 June 2025
+  </div>
+</a>
+
+    
+      <a href="/posts/vestigial-live-at-phobos/" class="card">
+  <div class="card__header">Miscellanea</div>
+  <h2 class="card__title ">Vestigial live at Phobos 2024</h2>
+  <p class="card__excerpt">
+    If you need a little nudge to get your ticket to Phobos Festival, then here it is.
+
+
+  </p>
+  <div class="card__footer">
+    15 June 2025
+  </div>
+</a>
+
+    
+      <a href="/posts/mixtape-1/" class="card">
+  <div class="card__header">Mixtape</div>
+  <h2 class="card__title ">Hypogeum Mixtape #1</h2>
+  <p class="card__excerpt">
+    
+  </p>
+  <div class="card__footer">
+    13 June 2025
+  </div>
+</a>
+
+    
+      <a href="/posts/cd-haul-2025-06-11/" class="card">
+  <div class="card__header">Miscellanea</div>
+  <h2 class="card__title ">CD haul, June 11. 2025</h2>
+  <p class="card__excerpt">
+    
+  </p>
+  <div class="card__footer">
+    11 June 2025
   </div>
 </a>
 

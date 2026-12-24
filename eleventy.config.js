@@ -122,13 +122,13 @@ export default function (config) {
         compileOptions: {
             permalink: function (_contents, inputPath) {
                 let parsed = path.parse(inputPath);
-                if (parsed.name.startsWith("_")) return false;
+                if (parsed.name.startsWith('_')) return false;
 
                 return `/${parsed.name}.css`;
             }
         },
         compile: async function (inputContent, inputPath) {
-            if (path.basename(inputPath).startsWith('_')) return;
+            // if (path.basename(inputPath).startsWith('_')) return;
 
             let result = sass.compileString(inputContent, {
                 loadPaths: [

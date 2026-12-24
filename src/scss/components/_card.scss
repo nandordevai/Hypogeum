@@ -14,6 +14,7 @@
     transparent
   );
   transition: --card-bg .2s ease-in-out;
+  break-inside: avoid;
 
   &:hover {
     --card-bg: var(--bg-hover);

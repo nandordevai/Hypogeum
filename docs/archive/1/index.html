@@ -16,10 +16,8 @@
     (function () {
       try {
         const saved = localStorage.getItem("theme");
-        // Optional: fall back to system preference if nothing is saved
         const prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
         const theme = saved || (prefersLight ? "light" : "dark");
-
         document.documentElement.setAttribute("data-theme", theme);
       } catch (e) {}
     })();
@@ -30,7 +28,7 @@
   <header class="header">
 
     <div class="header__top">
-      <div class="header__tagline">Exploring the dark underground</div>
+      <div class="header__tagline tagline"><span class="tagline__slide-in">Exploring</span> <span class="tagline__appear">the dark underground</span></div>
       <div class="header__controls">
         <button class="drone-toggle" id="droneBtn" aria-label="Toggle Ambient Drone">
           <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" style="vertical-align: middle; margin-right: 4px;">
@@ -53,24 +51,23 @@
     </div>
 
     <nav class="header__nav">
-      <ul class="header__nav-links">
+      <div class="header__link-bg"></div>
+      
         
-          
-          <li><a class="header__nav-link " href="/">Index</a></li>
+        <a class="header__nav-link " href="/">Index</a>
+      
         
-          
-          <li><a class="header__nav-link header__nav-link--active" href="/archive">Archive</a></li>
+        <a class="header__nav-link header__nav-link--active" href="/archive">Archive</a>
+      
         
-          
-          <li><a class="header__nav-link " href="/about">About</a></li>
+        <a class="header__nav-link " href="/about">About</a>
+      
         
-          
-          <li><a class="header__nav-link " href="/contact">Contact</a></li>
+        <a class="header__nav-link " href="/contact">Contact</a>
+      
         
-          
-          <li><a class="header__nav-link " href="/submissions">Submissions</a></li>
-        
-      </ul>
+        <a class="header__nav-link " href="/submissions">Submissions</a>
+      
       <!-- <div class="nav-controls">
         <button class="icon-btn" aria-label="Search">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -95,119 +92,118 @@
 
   <section class="excerpts excerpts--archive">
     
-      <a href="/posts/unearthed-2/" class="card">
+      <a href="/posts/unearthed-17/" class="card">
   <div class="card__header">Unearthed</div>
-  <h2 class="card__title ">Unearthed #2</h2>
+  <h2 class="card__title ">Unearthed #17</h2>
   <p class="card__excerpt">
-    
-New releases and older albums in this Unearthed.
+    Lots of interesting releases in this <strong>Unearthed</strong>, from slow cosmic ambient to noise, horror and ritual.
 
 
   </p>
   <div class="card__footer">
-    20 July 2025
+    19 March 2026
   </div>
 </a>
 
     
-      <a href="/posts/unearthed-3/" class="card">
-  <div class="card__header">Unearthed</div>
-  <h2 class="card__title ">Unearthed #3</h2>
+      <a href="/posts/womens-day-2026/" class="card">
+  <div class="card__header">Miscellanea</div>
+  <h2 class="card__title ">Female Producers in Dark Ambient</h2>
   <p class="card__excerpt">
     
-My recommendations of new and older releases.
+I realized that I wasn’t paying enough attention to actively seeking out and promoting female producers in this genre. This post is an attempt to remedy that – please listen to these artists and support them. Art always needs every voice, every viewpoint, and every experience to remain relevant to our lives.
 
 
   </p>
   <div class="card__footer">
-    28 July 2025
+    8 March 2026
   </div>
 </a>
 
     
-      <a href="/posts/unearthed-4/" class="card">
+      <a href="/posts/unearthed-16/" class="card">
   <div class="card__header">Unearthed</div>
-  <h2 class="card__title ">Unearthed #4</h2>
+  <h2 class="card__title ">Unearthed #16</h2>
   <p class="card__excerpt">
-    
-Two weeks’ worth of recommendations are coming out together this time — I’ve slowed down a bit; it’s summer, it’s hot, that’s how it is. In return, I tried to gather enough so that you’ll have something to listen to for an entire vacation.
+    From now on I will only recommend new releases in <strong>Unearthed</strong>, as there’s a lot to review. Older albums will get their own column soon.
 
 
   </p>
   <div class="card__footer">
-    7 August 2025
+    7 March 2026
   </div>
 </a>
 
     
-      <a href="/posts/unearthed-5/" class="card">
-  <div class="card__header">Unearthed</div>
-  <h2 class="card__title ">Unearthed #5</h2>
+      <a href="/posts/passing-through-five-portals/" class="card">
+  <div class="card__header">Reviews</div>
+  <h2 class="card__title ">“Passing Through Five Portals”</h2>
   <p class="card__excerpt">
     
-In the first Unearthed after the summer break, we’re tuning in to the collaboration between Kloob and Onasander on their album Goês. Its slow, pulsing drones conjure the spirit of the dead in the final chapter of the Witchcraft trilogy.
+The album was released on December 19, 2025, and I’ve essentially been living with it ever since: listening while commuting, working, or studying, and several times just lying in bed, half-asleep. I’ve had a lot going on in my life recently, and this album – with the journey implied by its title – has consistently helped my troubled mind find relief.
 
 
   </p>
   <div class="card__footer">
-    25 August 2025
+    25 February 2026
   </div>
 </a>
 
     
-      <a href="/posts/unearthed-6/" class="card">
+      <a href="/posts/unearthed-15/" class="card">
   <div class="card__header">Unearthed</div>
-  <h2 class="card__title ">Unearthed #6</h2>
+  <h2 class="card__title ">Unearthed #15</h2>
   <p class="card__excerpt">
-    
-First up is the debut album from Kristof Bathory (Dawn of Ashes) and his new dark ambient side project, Bleak Haven. Oblivion dives into dark space ambient territory with subtle hints of horror.
+    New releases, Nacht Radio mixtape and a playlist from This Is Darkness.
 
 
   </p>
   <div class="card__footer">
-    2 September 2025
+    11 February 2026
   </div>
 </a>
 
     
-      <a href="/posts/unearthed-7/" class="card">
+      <a href="/posts/unearthed-14/" class="card">
   <div class="card__header">Unearthed</div>
-  <h2 class="card__title ">Unearthed #7</h2>
+  <h2 class="card__title ">Unearthed #14</h2>
   <p class="card__excerpt">
     
-Dark ambient, neoclassical and apocalyptic folk releases in this <strong>Unearthed</strong>.
+Welcome to the first Unearthed of 2026 to feature albums actually released this year.
 
 
   </p>
   <div class="card__footer">
-    14 September 2025
+    2 February 2026
   </div>
 </a>
 
     
-      <a href="/posts/mixtape-3/" class="card">
-  <div class="card__header">Mixtape</div>
-  <h2 class="card__title ">Hypogeum mixtape #3</h2>
+      <a href="/posts/unearthed-13-2/" class="card">
+  <div class="card__header">Unearthed</div>
+  <h2 class="card__title ">Unearthed #13 (part 2)</h2>
   <p class="card__excerpt">
-    
+    Okay, so this took much longer than expected. Sorry for the delay – exam period, job searching, and other stuff left me with very little time and energy to write posts. I’ll pick up the rhythm in February…
+
+
   </p>
   <div class="card__footer">
-    29 September 2025
+    2 January 2026
   </div>
 </a>
 
     
-      <a href="/posts/unearthed-8/" class="card">
+      <a href="/posts/unearthed-13-1/" class="card">
   <div class="card__header">Unearthed</div>
-  <h2 class="card__title ">Unearthed #8</h2>
+  <h2 class="card__title ">Unearthed #13 (part 1)</h2>
   <p class="card__excerpt">
     
-Recommended albums, and a mixtape from Mark O’Shea.
+Due to the high number of releases (and skipping last week’s Unearthed), my recommendations for the end of the year will be split into two parts. Here is part 1.
 
 
   </p>
   <div class="card__footer">
-    6 October 2025
+    22 December 2025
   </div>
 </a>
 

@@ -82,15 +82,17 @@
 
   &__nav {
     letter-spacing: 0.14em;
-    display: flex;
-    justify-content: space-between;
+    justify-content: flex-start;
     align-items: center;
     padding-block: var(--space-s);
     font-family: var(--font-mono);
     font-size: var(--font-xs);
+    position: relative;
+    display: inline-flex;
 
     @include respond-to('md') {
       font-size: var(--font-s);
+      gap: var(--space-m);
     }
 
     @include respond-to('lg') {
@@ -101,7 +103,6 @@
   &__nav-links {
     display: flex;
     list-style: none;
-    text-transform: uppercase;
 
     @include respond-to('sm') {
       gap: 0;
@@ -112,6 +113,21 @@
     }
   }
 
+  &__link-bg {
+    position: absolute;
+    top: var(--space-s);
+    bottom: var(--space-s);
+    left: 0;
+    background-color: var(--bg-hover);
+    border-radius: var(--space-xs);
+    opacity: 0;
+    pointer-events: none;
+    transition:
+      transform 0.3s cubic-bezier(0.25, 1, 0.5, 1),
+      width 0.3s cubic-bezier(0.25, 1, 0.5, 1),
+      opacity 0.2s ease;
+  }
+
   &__nav-link {
     color: var(--text-secondary);
     text-decoration: none !important;
@@ -120,6 +136,9 @@
     padding-block: var(--space-xs);
     padding-inline: var(--space-s);
     border-radius: var(--space-xs);
+    text-transform: uppercase;
+    position: relative;
+    z-index: 1;
 
     @include respond-to('md') {
       padding-inline: var(--space-m);
@@ -128,6 +147,9 @@
     &:hover,
     &--active {
       color: var(--text-primary) !important;
+    }
+
+    &--active {
       background-color: var(--bg-hover);
     }
   }

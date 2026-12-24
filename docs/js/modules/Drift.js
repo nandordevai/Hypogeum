@@ -9,6 +9,13 @@ export class Drift extends AudioModule {
     this.lookAhead = 0.1;
     this.nextEventTime = ctx.currentTime;
     this.level = 0;
+    this._speed = 1;
+  }
+
+  set speed(value) {
+    if (value === 0) return;
+
+    this._speed = value;
   }
 
   update() {
@@ -17,7 +24,7 @@ export class Drift extends AudioModule {
     if (now >= this.nextEventTime) {
       const base = Math.random() * 2 - 1;
       const targetValue = base * this.level;
-      const duration = Math.random() * 3 + 1;
+      const duration = Math.random() * (1 / this._speed) + 1;
       const timeConstant = duration / 3;
 
       this.node.offset.setTargetAtTime(targetValue, now, timeConstant);

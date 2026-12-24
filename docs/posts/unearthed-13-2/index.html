@@ -16,10 +16,8 @@
     (function () {
       try {
         const saved = localStorage.getItem("theme");
-        // Optional: fall back to system preference if nothing is saved
         const prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
         const theme = saved || (prefersLight ? "light" : "dark");
-
         document.documentElement.setAttribute("data-theme", theme);
       } catch (e) {}
     })();
@@ -30,7 +28,7 @@
   <header class="header">
 
     <div class="header__top">
-      <div class="header__tagline">Exploring the dark underground</div>
+      <div class="header__tagline tagline"><span class="tagline__slide-in">Exploring</span> <span class="tagline__appear">the dark underground</span></div>
       <div class="header__controls">
         <button class="drone-toggle" id="droneBtn" aria-label="Toggle Ambient Drone">
           <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" style="vertical-align: middle; margin-right: 4px;">
@@ -53,24 +51,23 @@
     </div>
 
     <nav class="header__nav">
-      <ul class="header__nav-links">
+      <div class="header__link-bg"></div>
+      
         
-          
-          <li><a class="header__nav-link " href="/">Index</a></li>
+        <a class="header__nav-link " href="/">Index</a>
+      
         
-          
-          <li><a class="header__nav-link " href="/archive">Archive</a></li>
+        <a class="header__nav-link " href="/archive">Archive</a>
+      
         
-          
-          <li><a class="header__nav-link " href="/about">About</a></li>
+        <a class="header__nav-link " href="/about">About</a>
+      
         
-          
-          <li><a class="header__nav-link " href="/contact">Contact</a></li>
+        <a class="header__nav-link " href="/contact">Contact</a>
+      
         
-          
-          <li><a class="header__nav-link " href="/submissions">Submissions</a></li>
-        
-      </ul>
+        <a class="header__nav-link " href="/submissions">Submissions</a>
+      
       <!-- <div class="nav-controls">
         <button class="icon-btn" aria-label="Search">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
