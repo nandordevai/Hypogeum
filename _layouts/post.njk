@@ -12,9 +12,7 @@
     {{ content | safe }}
 
     <div class="page__footer">
-      {{ date.toLocaleString('en-GB', {
-        year: 'numeric', month: 'long', day: 'numeric', hour: 'numeric', minute: 'numeric'
-      }) }}
+      {{ date | formatDate }}
     </div>
 
 </main>

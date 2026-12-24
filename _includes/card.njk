@@ -5,8 +5,6 @@
     {{ post.data.page.excerpt | markdown | safe }}
   </p>
   <div class="card__footer">
-    {{ post.data.date.toLocaleString('en-GB', {
-      year: 'numeric', month: 'long', day: 'numeric', hour: 'numeric', minute: 'numeric'
-    }) }}
+    {{ post.data.date | formatDate }}
   </div>
 </a>

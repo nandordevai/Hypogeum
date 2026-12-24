@@ -42,14 +42,9 @@ export default function (config) {
     });
 
     config.addFilter('formatDate', (content) => {
-        return content?.toLocaleString(
-            'en-GB',
-            {
-                year: 'numeric',
-                month: 'long',
-                day: 'numeric',
-            }
-        );
+        const dateTimeFormatter = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long' });
+        const date = content instanceof Date ? content : new Date(content);
+        return dateTimeFormatter.format(date);
     });
 
     // preprocessor

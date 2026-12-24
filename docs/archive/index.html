@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <meta property="og:title" content="Hypogeum ※ dark ambient // ritual // drone // industrial">
+  
+  <title>Hypogeum — Dark Ambient, Drone, Ritual & Industrial Music</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&family=Space+Grotesk:wght@300..700&family=Cinzel+Decorative:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/main.css">
+  <script type="module" src="/js/main.js"></script>
+  <script>
+    (function () {
+      try {
+        const saved = localStorage.getItem("theme");
+        // Optional: fall back to system preference if nothing is saved
+        const prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
+        const theme = saved || (prefersLight ? "light" : "dark");
+
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+
+  <header class="header">
+
+    <div class="header__top">
+      <div class="header__tagline">Exploring the dark underground</div>
+      <div class="header__controls">
+        <button class="drone-toggle" id="droneBtn" aria-label="Toggle Ambient Drone">
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" style="vertical-align: middle; margin-right: 4px;">
+            <polygon points="11,5 6,9 2,9 2,15 6,15 11,19 11,5"/>
+            <path d="M15.54,8.46a5,5,0,0,1,0,7.07" fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="M19.07,4.93a10,10,0,0,1,0,14.14" fill="none" stroke="currentColor" stroke-width="2"/>
+          </svg>
+          AMBIENT DRONE: <span id="droneStatus" class="drone-toggle__status">OFF</span>
+        </button>
+
+        <button class="theme-toggle" id="themeBtn" aria-label="Toggle Dark / Light Theme">
+          THEME: <span class="theme-toggle__active-mode" id="themeMode"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="header__masthead">
+      <h1 class="header__title bg-drift">HYP<span class="header__deco">O</span>GEUM</h1>
+      <h2 class="header__sub-masthead">DARK AMBIENT // DRONE // RITUAL // INDUSTRIAL</h2>
+    </div>
+
+    <nav class="header__nav">
+      <ul class="header__nav-links">
+        
+          
+          <li><a class="header__nav-link " href="/">Index</a></li>
+        
+          
+          <li><a class="header__nav-link header__nav-link--active" href="/archive">Archive</a></li>
+        
+          
+          <li><a class="header__nav-link " href="/about">About</a></li>
+        
+          
+          <li><a class="header__nav-link " href="/contact">Contact</a></li>
+        
+          
+          <li><a class="header__nav-link " href="/submissions">Submissions</a></li>
+        
+      </ul>
+      <!-- <div class="nav-controls">
+        <button class="icon-btn" aria-label="Search">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+        <button class="icon-btn" aria-label="Menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div> -->
+    </nav>
+  </header>
+
+  
+
+  <main class="content-grid content-grid--archive">
+
+  <section class="excerpts excerpts--archive">
+    
+      <a href="/posts/nacht-2025-06-07/" class="card">
+  <div class="card__header">Miscellanea</div>
+  <h2 class="card__title ">Nacht 2025-06-07</h2>
+  <p class="card__excerpt">
+    
+Let’s start our shared dark ambient activity with a mixtape: Winter Light’s 'Nacht' program features Joel Gilardini, Maeror Tri, Caldon Glover, Vidna Obmana, Violent Grief, and others.
+
+
+  </p>
+  <div class="card__footer">
+    7 June 2025
+  </div>
+</a>
+
+    
+      <a href="/posts/cd-haul-2025-06-11/" class="card">
+  <div class="card__header">Miscellanea</div>
+  <h2 class="card__title ">CD haul, June 11. 2025</h2>
+  <p class="card__excerpt">
+    
+  </p>
+  <div class="card__footer">
+    11 June 2025
+  </div>
+</a>
+
+    
+      <a href="/posts/mixtape-1/" class="card">
+  <div class="card__header">Mixtape</div>
+  <h2 class="card__title ">Hypogeum Mixtape #1</h2>
+  <p class="card__excerpt">
+    
+  </p>
+  <div class="card__footer">
+    13 June 2025
+  </div>
+</a>
+
+    
+      <a href="/posts/vestigial-live-at-phobos/" class="card">
+  <div class="card__header">Miscellanea</div>
+  <h2 class="card__title ">Vestigial live at Phobos 2024</h2>
+  <p class="card__excerpt">
+    If you need a little nudge to get your ticket to Phobos Festival, then here it is.
+
+
+  </p>
+  <div class="card__footer">
+    15 June 2025
+  </div>
+</a>
+
+    
+      <a href="/posts/echoes-of-the-hollow-earth/" class="card">
+  <div class="card__header">Miscellanea</div>
+  <h2 class="card__title ">Echoes of the Hollow Earth</h2>
+  <p class="card__excerpt">
+    
+New Cryo Chamber release: Echoes of the Hollow Earth.
+
+
+  </p>
+  <div class="card__footer">
+    17 June 2025
+  </div>
+</a>
+
+    
+      <a href="/posts/cd-haul-2025-07-01/" class="card">
+  <div class="card__header">Miscellanea</div>
+  <h2 class="card__title ">Lustmord CD</h2>
+  <p class="card__excerpt">
+    
+&gt; “My music is not meant to be explained - only listened to as a means of exposing the sheer insignificance of our primitive thoughts and actions within the vast scale of the cosmos - a scale which we as a species are ill equipped to comprehend.”
+
+
+  </p>
+  <div class="card__footer">
+    1 July 2025
+  </div>
+</a>
+
+    
+      <a href="/posts/unearthed-1/" class="card">
+  <div class="card__header">Unearthed</div>
+  <h2 class="card__title ">Unearthed #1</h2>
+  <p class="card__excerpt">
+    
+Welcome to <strong>Unearthed</strong>, a column where I share some of my favourite dark ambient releases.
+
+
+  </p>
+  <div class="card__footer">
+    6 July 2025
+  </div>
+</a>
+
+    
+      <a href="/posts/mixtape-2/" class="card">
+  <div class="card__header">Mixtape</div>
+  <h2 class="card__title ">Hypogeum mixtape #2</h2>
+  <p class="card__excerpt">
+    
+  </p>
+  <div class="card__footer">
+    11 July 2025
+  </div>
+</a>
+
+    
+
+  </section>
+
+  </main>
+
+  <div class="pagination">
+    
+    
+        <a class="pagination__link" href="/archive/1/">Older posts</a>
+    
+  </div>
+
+
+
+  <footer class="footer">
+    <div>
+      © 2027 HYPOGEUM WEBZINE //
+    </div>
+    <div>
+      <a class="footer__link" href="/archive">ARCHIVE</a>
+      <a class="footer__link" href="/about">ABOUT</a>
+      <a class="footer__link" href="/contact">CONTACT</a>
+      <a class="footer__link" href="/submissions">SUBMISSIONS</a>
+    </div>
+  </footer>
+
+</body>
+</html>
