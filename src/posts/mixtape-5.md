@@ -20,6 +20,4 @@ Sole Massif – Structural Interference
 Hibernant – Burial Of The Planet
 {% endtracklist %}
 
-<p class="card__excerpt">
-  <a href="https://www.mixcloud.com/hypogeum_hu/hypogeum-5/" target="_blank">Listen on Mixcloud</a>
-</p>
+{% mixcloudlink 'https://www.mixcloud.com/hypogeum_hu/hypogeum-5/' %}

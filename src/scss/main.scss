@@ -5,7 +5,7 @@
 .nav-controls {
   display: flex;
   align-items: center;
-  gap: 18px;
+  gap: var(--space-m);
 }
 
 .icon-btn {
@@ -16,7 +16,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 4px;
+  padding: var(--space-xs);
   transition: color 0.2s ease;
 }
 

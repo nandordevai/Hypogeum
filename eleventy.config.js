@@ -94,6 +94,12 @@ export default function (config) {
         return `<iframe class="youtube" src="${src}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
     });
 
+    config.addShortcode('mixcloudlink', (url) => {
+        return `<p class="card__excerpt">
+            <a href="${url}" target="_blank">Listen on Mixcloud</a>
+        </p>`;
+    });
+
     config.addPairedShortcode('tracklist', (items) => {
         return `<ol class="mixtape__tracklist">
             ${items.trim().split('\n').map(line => `<li class="mixtape__track">${line}</li>`).join('')}
