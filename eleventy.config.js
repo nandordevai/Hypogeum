@@ -55,9 +55,6 @@ export default function (config) {
     // preprocessor
 
     config.addPreprocessor('drafts', 'md', (data, _content) => {
-        if (data.draft) {
-            console.log(data.page.inputPath, { isProduction, draft: data.draft });
-        }
         if (data.draft && isProduction) {
             return false;
         }
@@ -108,24 +105,18 @@ export default function (config) {
 
     // collection
 
-    config.addCollection('indexFeatured', (collection) => {
-        const posts = collection.getAllSorted()
-            .reverse()
-            .filter(item => item.data.featured);
-        return posts;
-    });
-
     config.addCollection('mixtapes', (collection) => {
-        return collection.getAllSorted()
+        return collection.getFilteredByTag('post')
             .reverse()
             .filter(item => item.data.column === 'Mixtape')
             .slice(0, 1);
     });
 
-    config.addCollection('archive', (collection) => {
-        return collection.getFilteredByTags('post')
+    config.addCollection('featured', (collection) => {
+        return collection.getFilteredByTag('post')
             .reverse()
-            .filter(item => item.data.featured === undefined);
+            .filter(item => item.data.column !== 'Mixtape')
+            .slice(0, 9);
     });
 
     // extension

@@ -1,5 +1,4 @@
 ---
-tags: post
 title: "Hypogeum mixtape #2"
 date: 2025-07-11t13:00:00.0+02:00
 column: Mixtape

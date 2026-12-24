@@ -1,7 +1,6 @@
 ---
 title: "Hypogeum mixtape #3"
 date: 2025-09-29t20:30:00.0+02:00
-tags: post
 column: Mixtape
 ---
 

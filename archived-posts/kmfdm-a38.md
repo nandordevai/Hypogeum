@@ -1,6 +1,5 @@
 ---
 title: "Concert recommendation: KMFDM at A38"
-tags: post
 date: 2025-07-30t18:10:00.0+02:00
 column: Events
 ---

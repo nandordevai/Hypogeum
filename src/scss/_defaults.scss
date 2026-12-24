@@ -57,3 +57,10 @@ hr {
   border: none;
   border-block-start: var(--border-width) solid var(--border-color);
 }
+
+blockquote {
+  border-inline-start: var(--border-width) solid var(--border-color);
+  padding-inline-start: var(--space-m);
+  font-style: italic;
+  max-width: 35rem;
+}

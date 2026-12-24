@@ -5,17 +5,18 @@
   border-block-start: var(--border-width) solid var(--border-color);
   display: flex;
   flex-direction: column;
-  transition: background-color 0.2s ease;
   text-decoration: none;
   color: inherit;
+  background-image: linear-gradient(
+    to bottom,
+    var(--card-bg),
+    var(--card-bg) 70%,
+    transparent
+  );
+  transition: --card-bg .2s ease-in-out;
 
   &:hover {
-    background-image: radial-gradient(
-      circle at 25% 0,
-      var(--bg-hover),
-      var(--bg-hover) 60%,
-      transparent
-    );
+    --card-bg: var(--bg-hover);
   }
 
   &__header {

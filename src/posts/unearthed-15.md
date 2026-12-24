@@ -1,6 +1,5 @@
 ---
 title: "Unearthed #15"
-tags: post
 column: Unearthed
 date: 2026-02-11 20:00:00 +01:00
 ---

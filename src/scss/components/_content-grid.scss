@@ -18,4 +18,8 @@
   @include respond-to('xl') {
     grid-template-columns: 3fr 1fr;
   }
+
+  &--archive {
+    grid-template-columns: 1fr;
+  }
 }

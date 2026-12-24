@@ -1,6 +1,5 @@
 ---
 title: 'Primordial Sounds #1'
-tags: post
 date: 2026-11-12 19:00:00 +01:00
 column: 'Primordial Sounds'
 ---

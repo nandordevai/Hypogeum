@@ -5,7 +5,6 @@ pagination:
   alias: redirect
 permalink: "{{ redirect.from }}"
 layout: redirect
-tags: post
 eleventyExcludeFromCollections: true
 ---
 

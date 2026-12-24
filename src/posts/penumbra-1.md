@@ -1,8 +1,6 @@
 ---
 title: 'Penumbra – Start of a new column'
-tags: post
 date: 2026-11-12 19:00:00 +01:00
-featured: true
 column: Penumbra
 ---
 

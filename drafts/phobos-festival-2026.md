@@ -1,8 +1,6 @@
 ---
 title: 'Chapter XIV of Phobos'
-tags: post
 date: 2026-12-01 20:00:00 +01:00
-featured: true
 column: 'Concert Reviews'
 ---
 

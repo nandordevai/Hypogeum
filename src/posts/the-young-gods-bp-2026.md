@@ -1,7 +1,6 @@
 ---
 title: The Young Gods live at Budapest
 date: 2025-10-24t18:00:00.0+02:00
-tags: post
 column: Events
 ---
 

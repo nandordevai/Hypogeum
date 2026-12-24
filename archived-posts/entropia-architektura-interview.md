@@ -1,6 +1,5 @@
 ---
 title: "„Kilépünk az esetlegesség erődjéből”"
-tags: post
 date: 2025-12-12t20:45:00.0+01:00
 column: Interviews
 ---

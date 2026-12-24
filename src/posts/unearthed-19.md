@@ -1,8 +1,6 @@
 ---
 title: '2026 December Releases'
-tags: post
 date: 2026-11-25 20:00:00 +01:00
-featured: true
 column: Unearthed
 ---
 

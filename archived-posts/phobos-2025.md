@@ -1,5 +1,4 @@
 ---
-tags: post
 title: Phobos festival 2025
 date: 2025-06-10t20:50:00.0+01:00
 column: Events

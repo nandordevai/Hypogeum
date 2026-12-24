@@ -4,4 +4,5 @@
   display: flex;
   gap: var(--space-m);
   justify-content: center;
+  border-block-start: var(--border-width) solid var(--border-color);
 }

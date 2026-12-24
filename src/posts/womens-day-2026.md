@@ -1,6 +1,5 @@
 ---
 title: 'Female Producers in Dark Ambient'
-tags: post
 date: 2026-03-08 12:30:00 +01:00
 column: Miscellanea
 ---

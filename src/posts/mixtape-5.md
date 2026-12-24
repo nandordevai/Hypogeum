@@ -1,6 +1,5 @@
 ---
 title: 'Mixtape #5 – Exodus of the Gods'
-tags: post
 date: 2026-11-12 19:00:00 +01:00
 column: Mixtape
 ---

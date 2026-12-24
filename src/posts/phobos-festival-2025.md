@@ -1,7 +1,6 @@
 ---
 title: Phobos festival 2025
 date: 2025-10-27t21:00:00.0+01:00
-tags: post
 column: 'Concert Reviews'
 ---
 

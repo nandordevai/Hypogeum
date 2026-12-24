@@ -1,34 +1,28 @@
 ---
 pagination:
-    data: collections.archive
+    data: collections.posts
     alias: posts
-    size: 12
+    size: 8
 ---
 
 {% extends '_layouts/base.njk' %}
 
 {% block content %}
 
-  <main class="content-grid">
+  <main class="content-grid content-grid--archive">
 
-  {% for column in range(0, 4) %}
-    <section class="column">
-
-    {% for item in range(0, 3) %}
-      {% set post = posts[column * 3 + item] %}
-      {% if post %}
-        {% include 'card.njk' %}
-      {% endif %}
+  <section class="excerpts excerpts--archive">
+    {% for post in posts %}
+      {% include 'card.njk' %}
     {% endfor %}
 
-    </section>
-  {% endfor %}
+  </section>
 
   </main>
 
   <div class="pagination">
     {% if pagination.href.previous %}
-        <a class="pagination__link" href="{{ pagination.href.previous }}">Newer posts</a>
+        <a class="pagination__link" href="{{ pagination.href.previous }}">Newer posts</a> //
     {% endif %}
     {% if pagination.href.next %}
         <a class="pagination__link" href="{{ pagination.href.next }}">Older posts</a>

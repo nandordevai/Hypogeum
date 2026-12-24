@@ -1,20 +1,25 @@
 @use '../breakpoints' as *;
 
 .excerpts {
+  --column-mod: 0;
   column-count: 1;
   column-rule: var(--border-width) solid var(--border-color);
   column-gap: 0;
   border-inline-end: var(--border-width) solid var(--border-color);
 
+  &--archive {
+    --column-mod: 1;
+  }
+
   @include respond-to('md') {
-    column-count: 1;
+    column-count: calc(1 + var(--column-mod));
   }
 
   @include respond-to('lg') {
-    column-count: 2;
+    column-count: calc(2 + var(--column-mod));
   }
 
   @include respond-to('xl') {
-    column-count: 3;
+    column-count: calc(3 + var(--column-mod));
   }
 }

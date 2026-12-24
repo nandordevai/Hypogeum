@@ -1,6 +1,5 @@
 ---
 title: "Buried Finds #1"
-tags: post
 date: 2026-03-22 19:00:00 +01:00
 column: 'Buried Finds'
 ---

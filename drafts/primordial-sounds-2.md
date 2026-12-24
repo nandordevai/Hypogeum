@@ -1,9 +1,7 @@
 ---
 title: 'Drones & rituals – from Sephiroth to Ain Soph'
-tags: post
 date: 2026-11-12 19:00:00 +01:00
 column: 'Primordial Sounds'
-featured: true
 special: true
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: Hradby Samoty festival in Bratislava
 date: 2025-10-22t19:30:00.0+02:00
-tags: post
 column: Events
 ---
 

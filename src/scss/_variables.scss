@@ -1,3 +1,9 @@
+@property --card-bg {
+  syntax: '<color>';
+  initial-value: transparent;
+  inherits: false;
+}
+
 :root {
   --base-size: 1rem;
 
@@ -29,6 +35,7 @@
   --space-xl: calc(2 * var(--space-l));
 
   --border-width: 1px;
+
 }
 
 :root[data-theme="dark"] {
