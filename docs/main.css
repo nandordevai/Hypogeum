@@ -128,6 +128,12 @@ blockquote {
 @view-transition {
   navigation: auto;
 }
+::view-transition-group(*) {
+  animation-duration: 0.5s;
+  animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Keeps text crisp during scaling instead of stretching weirdly */
 .card {
   padding: var(--space-m);
   border-block-start: var(--border-width) solid var(--border-color);

@@ -68,3 +68,8 @@ blockquote {
 @view-transition {
   navigation: auto;
 }
+
+::view-transition-group(*) {
+  animation-duration: 0.5s;
+  animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
