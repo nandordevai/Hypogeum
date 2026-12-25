@@ -5,4 +5,8 @@
   gap: var(--space-m);
   justify-content: center;
   border-block-start: var(--border-width) solid var(--border-color);
+
+  &__inactive {
+    color: var(--text-muted);
+  }
 }

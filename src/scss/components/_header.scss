@@ -125,6 +125,7 @@
     text-transform: uppercase;
     position: relative;
     z-index: 1;
+    text-shadow: 1px 1px 1px var(--border-color);
 
     @include respond-to('md') {
       padding-inline: var(--space-m);

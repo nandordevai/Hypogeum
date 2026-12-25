@@ -143,6 +143,11 @@ blockquote {
   background-image: linear-gradient(to bottom, var(--card-bg), var(--card-bg) 70%, transparent);
   transition: --card-bg 0.2s ease-in-out;
   break-inside: avoid;
+  transform: translateZ(0);
+  display: inline-block;
+  width: 100%;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
 }
 .card:hover {
   --card-bg: var(--bg-hover);
@@ -195,7 +200,26 @@ blockquote {
   letter-spacing: 0.08em;
   color: var(--accent-color);
 }
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .card {
+      animation: reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 80%;
+    }
+  }
+}
 
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 .content-grid {
   display: grid;
 }
@@ -420,6 +444,7 @@ blockquote {
   text-transform: uppercase;
   position: relative;
   z-index: 1;
+  text-shadow: 1px 1px 1px var(--border-color);
 }
 @media (min-width: 48em) {
   .header__nav-link {
@@ -545,6 +570,9 @@ blockquote {
   gap: var(--space-m);
   justify-content: center;
   border-block-start: var(--border-width) solid var(--border-color);
+}
+.pagination__inactive {
+  color: var(--text-muted);
 }
 
 .profile {

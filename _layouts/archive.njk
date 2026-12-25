@@ -15,10 +15,15 @@
 
   <div class="pagination">
     {% if pagination.href.previous %}
-        <a class="pagination__link" href="{{ pagination.href.previous }}">Newer posts</a> //
+      <a class="pagination__link" href="{{ pagination.href.previous }}">Newer posts</a>
+    {% else %}
+      <span class="pagination__inactive">Newer posts</a>
     {% endif %}
+    //
     {% if pagination.href.next %}
         <a class="pagination__link" href="{{ pagination.href.next }}">Older posts</a>
+    {% else %}
+      <span class="pagination__inactive">Older posts</a>
     {% endif %}
   </div>
 
