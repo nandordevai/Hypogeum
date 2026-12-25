@@ -133,7 +133,6 @@ blockquote {
   animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
-/* Keeps text crisp during scaling instead of stretching weirdly */
 .card {
   padding: var(--space-m);
   border-block-start: var(--border-width) solid var(--border-color);
@@ -379,37 +378,26 @@ blockquote {
 }
 .header__nav {
   letter-spacing: 0.14em;
-  justify-content: flex-start;
   align-items: center;
   padding-block: var(--space-s);
   font-family: var(--font-mono);
   font-size: var(--font-xs);
   position: relative;
   display: inline-flex;
+  gap: 1px;
+  justify-content: space-between;
+  width: 100%;
 }
 @media (min-width: 48em) {
   .header__nav {
     font-size: var(--font-s);
     gap: var(--space-m);
+    justify-content: flex-start;
   }
 }
 @media (min-width: 64em) {
   .header__nav {
     font-size: var(--font-m);
-  }
-}
-.header__nav-links {
-  display: flex;
-  list-style: none;
-}
-@media (min-width: 40em) {
-  .header__nav-links {
-    gap: 0;
-  }
-}
-@media (min-width: 48em) {
-  .header__nav-links {
-    gap: var(--space-s);
   }
 }
 .header__link-bg {
@@ -484,11 +472,15 @@ blockquote {
 }
 
 .page {
-  margin: 0 auto;
-  max-width: 45rem;
   padding-block-end: var(--space-xl);
   padding-block-start: var(--space-l);
   color: var(--text-secondary);
+  border-block-start: var(--border-width) solid var(--border-color);
+  padding-inline: var(--space-m);
+}
+.page__content {
+  margin: 0 auto;
+  max-width: 45rem;
 }
 .page p {
   margin-block-end: var(--space-s);
@@ -503,9 +495,14 @@ blockquote {
   color: var(--text-primary);
 }
 .page h1 {
-  font-size: var(--font-2xl);
+  font-size: var(--font-xl);
   margin-block-start: var(--space-s);
   margin-block-end: var(--space-m);
+}
+@media (min-width: 48em) {
+  .page h1 {
+    font-size: var(--font-2xl);
+  }
 }
 .page h2 {
   font-size: var(--font-l);

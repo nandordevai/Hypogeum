@@ -6,14 +6,15 @@
 
 {% block content %}
 <main class="page" style="view-transition-name: {{ page.fileSlug }}">
-    <div class="page__header">{{ column }}</div>
-    <h1>{{ title }}</h1>
+    <div class="page__content">
+        <div class="page__header">{{ column }}</div>
+            <h1>{{ title }}</h1>
 
-    {{ content | safe }}
+            {{ content | safe }}
 
-    <div class="page__footer">
-      {{ date | formatDate }}
+            <div class="page__footer">
+            {{ date | formatDate }}
+        </div>
     </div>
-
 </main>
 {% endblock %}

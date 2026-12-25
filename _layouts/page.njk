@@ -3,7 +3,9 @@
 {% block content %}
 
 <main class="page">
-{{ content | safe }}
+  <div class="page__content">
+    {{ content | safe }}
+  </div>
 </main>
 
 {% endblock %}

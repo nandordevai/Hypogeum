@@ -82,34 +82,24 @@
 
   &__nav {
     letter-spacing: 0.14em;
-    justify-content: flex-start;
     align-items: center;
     padding-block: var(--space-s);
     font-family: var(--font-mono);
     font-size: var(--font-xs);
     position: relative;
     display: inline-flex;
+    gap: 1px;
+    justify-content: space-between;
+    width: 100%;
 
     @include respond-to('md') {
       font-size: var(--font-s);
       gap: var(--space-m);
+      justify-content: flex-start;
     }
 
     @include respond-to('lg') {
       font-size: var(--font-m);
-    }
-  }
-
-  &__nav-links {
-    display: flex;
-    list-style: none;
-
-    @include respond-to('sm') {
-      gap: 0;
-    }
-
-    @include respond-to('md') {
-      gap: var(--space-s);
     }
   }
 

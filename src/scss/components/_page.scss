@@ -1,9 +1,16 @@
+@use '../breakpoints' as *;
+
 .page {
-  margin: 0 auto;
-  max-width: 45rem;
   padding-block-end: var(--space-xl);
   padding-block-start: var(--space-l);
   color: var(--text-secondary);
+  border-block-start: var(--border-width) solid var(--border-color);
+  padding-inline: var(--space-m);
+
+  &__content {
+    margin: 0 auto;
+    max-width: 45rem;
+  }
 
   p {
     margin-block-end: var(--space-s);
@@ -20,9 +27,13 @@
   }
 
   h1 {
-    font-size: var(--font-2xl);
+    font-size: var(--font-xl);
     margin-block-start: var(--space-s);
     margin-block-end: var(--space-m);
+
+    @include respond-to('md') {
+      font-size: var(--font-2xl);
+    }
   }
 
   h2 {
