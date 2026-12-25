@@ -125,6 +125,9 @@ blockquote {
   max-width: 35rem;
 }
 
+@view-transition {
+  navigation: auto;
+}
 .card {
   padding: var(--space-m);
   border-block-start: var(--border-width) solid var(--border-color);
@@ -550,12 +553,6 @@ blockquote {
   border-block-start: var(--border-width) solid var(--border-color);
   padding-block-start: var(--space-m);
 }
-.tagline {
-  opacity: 0;
-  transition: transform 1s ease, opacity 3s ease;
-  transform: translateX(-100%);
-}
-
 .theme-toggle {
   background: none;
   border: none;

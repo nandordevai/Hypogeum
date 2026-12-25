@@ -1,4 +1,4 @@
-<a href="{{ post.url }}" class="card">
+<a href="{{ post.url }}" class="card" style="view-transition-name: {{ post.fileSlug }}">
   <div class="card__header">{{ post.data.column }}</div>
   <h2 class="card__title {{ 'card__title--lg' if post.data.special }}">{{ post.data.title }}</h2>
   <p class="card__excerpt">
