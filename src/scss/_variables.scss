@@ -9,12 +9,12 @@
 
   // fonts
   // font sizes
-  --step: 1.4;
+  --step: 1.2;
 
   --font-m: var(--base-size);
 
   --font-s: calc(var(--font-m) / var(--step));
-  --font-xs: calc(var(--font-s) / var(--step));
+  --font-xs: calc(var(--font-s) / (var(--step) + 0.2));
 
   --font-l: calc(var(--font-m) * var(--step));
   --font-xl: calc(var(--font-l) * var(--step));

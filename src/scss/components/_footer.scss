@@ -12,9 +12,12 @@
   letter-spacing: 0.08em;
   color: var(--text-muted);
   text-transform: uppercase;
+  flex-direction: column;
+  gap: var(--space-m);
 
   @include respond-to('md') {
     font-size: var(--font-s);
+    flex-direction: row;
   }
 
   &__link {
